@@ -1,0 +1,723 @@
+{
+  "continuous_neural": {
+    "n_seeds": 10,
+    "statistics_std_ddof": 0,
+    "mean_reported_grid_fraction": 1.0,
+    "std_reported_grid_fraction": 0.0,
+    "min_reported_grid_fraction": 1.0,
+    "max_reported_grid_fraction": 1.0,
+    "mean_frozen_audit_full_sublevel_fraction": 1.0,
+    "audit_pass_runs": 10,
+    "enclosed_level_set_runs": 0,
+    "search_box_limited_runs": 10,
+    "mean_search_seconds": 2.6544483363000153,
+    "optimization_protocol": {
+      "budget": "full",
+      "search_limit": 1.0,
+      "coarse_resolution": 21,
+      "refinement_resolutions": [
+        21,
+        101,
+        201
+      ],
+      "optimizer": "GA",
+      "optimizer_hyperparameters": {
+        "population_size": 72,
+        "generations": 38
+      },
+      "optimizer_evaluations": [
+        2808
+      ],
+      "parameter_bounds": [
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ]
+      ]
+    },
+    "validation_protocol": {
+      "equilibrium_tolerance": 1e-12,
+      "jacobian_atol": 1e-07,
+      "jacobian_rtol": 1e-05,
+      "jacobian_steps": [
+        0.0001,
+        1e-05,
+        1e-06
+      ],
+      "jacobian_required_passes": 2,
+      "level_set_safety_factor": 0.98,
+      "value_tolerance": 1e-12,
+      "decrease_tolerance": 1e-12,
+      "local_value_tolerance": 1e-10,
+      "local_gradient_tolerance": 1e-10,
+      "local_eigenvalue_tolerance": 1e-09,
+      "audit_kind": "deterministic_uniform_random",
+      "audit_region_definition": "full_sampled_sublevel_V_lt_c",
+      "audit_sample_count": 100000,
+      "audit_seed": 20260825,
+      "boundary_samples_per_edge": 2001
+    },
+    "environment": {
+      "python": "3.13.5",
+      "python_implementation": "CPython",
+      "platform_system": "Linux",
+      "platform_release": "6.18.35",
+      "machine": "x86_64",
+      "architecture": "64bit",
+      "numpy": "2.3.5",
+      "numpy_linear_algebra": {
+        "blas": {
+          "name": "scipy-openblas",
+          "version": "0.3.30",
+          "openblas configuration": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64"
+        },
+        "lapack": {
+          "name": "scipy-openblas",
+          "version": "0.3.30",
+          "openblas configuration": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64"
+        }
+      },
+      "torch": "2.10.0+cpu",
+      "matplotlib": "3.10.8"
+    }
+  },
+  "discrete_neural": {
+    "n_seeds": 10,
+    "statistics_std_ddof": 0,
+    "mean_reported_grid_fraction": 1.0,
+    "std_reported_grid_fraction": 0.0,
+    "min_reported_grid_fraction": 1.0,
+    "max_reported_grid_fraction": 1.0,
+    "mean_frozen_audit_full_sublevel_fraction": 1.0,
+    "audit_pass_runs": 10,
+    "enclosed_level_set_runs": 0,
+    "search_box_limited_runs": 10,
+    "mean_search_seconds": 3.849242303899996,
+    "optimization_protocol": {
+      "budget": "full",
+      "search_limit": 1.0,
+      "coarse_resolution": 21,
+      "refinement_resolutions": [
+        21,
+        101,
+        201
+      ],
+      "optimizer": "PSO",
+      "optimizer_hyperparameters": {
+        "swarm_size": 72,
+        "iterations": 48
+      },
+      "optimizer_evaluations": [
+        3528
+      ],
+      "parameter_bounds": [
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -3.0,
+          3.0
+        ]
+      ]
+    },
+    "validation_protocol": {
+      "equilibrium_tolerance": 1e-12,
+      "jacobian_atol": 1e-07,
+      "jacobian_rtol": 1e-05,
+      "jacobian_steps": [
+        0.0001,
+        1e-05,
+        1e-06
+      ],
+      "jacobian_required_passes": 2,
+      "level_set_safety_factor": 0.98,
+      "value_tolerance": 1e-12,
+      "decrease_tolerance": 1e-12,
+      "local_value_tolerance": 1e-10,
+      "local_gradient_tolerance": 1e-10,
+      "local_eigenvalue_tolerance": 1e-09,
+      "audit_kind": "deterministic_uniform_random",
+      "audit_region_definition": "full_sampled_sublevel_V_lt_c",
+      "audit_sample_count": 100000,
+      "audit_seed": 20260825,
+      "boundary_samples_per_edge": 2001
+    },
+    "environment": {
+      "python": "3.13.5",
+      "python_implementation": "CPython",
+      "platform_system": "Linux",
+      "platform_release": "6.18.35",
+      "machine": "x86_64",
+      "architecture": "64bit",
+      "numpy": "2.3.5",
+      "numpy_linear_algebra": {
+        "blas": {
+          "name": "scipy-openblas",
+          "version": "0.3.30",
+          "openblas configuration": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64"
+        },
+        "lapack": {
+          "name": "scipy-openblas",
+          "version": "0.3.30",
+          "openblas configuration": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64"
+        }
+      },
+      "torch": "2.10.0+cpu",
+      "matplotlib": "3.10.8"
+    }
+  },
+  "method1_quadratic": {
+    "n_seeds": 10,
+    "statistics_std_ddof": 0,
+    "mean_reported_grid_fraction": 0.24734158415841584,
+    "std_reported_grid_fraction": 0.003601705447312848,
+    "min_reported_grid_fraction": 0.2404950495049505,
+    "max_reported_grid_fraction": 0.25094059405940594,
+    "mean_frozen_audit_full_sublevel_fraction": 0.251101,
+    "audit_pass_runs": 10,
+    "enclosed_level_set_runs": 10,
+    "search_box_limited_runs": 0,
+    "mean_search_seconds": 1.3927644420999967,
+    "optimization_protocol": {
+      "budget": "full",
+      "search_limit": 1.5,
+      "coarse_resolution": 21,
+      "refinement_resolutions": [
+        21,
+        101,
+        201
+      ],
+      "optimizer": "GA",
+      "optimizer_hyperparameters": {
+        "population_size": 72,
+        "generations": 38
+      },
+      "optimizer_evaluations": [
+        2808
+      ],
+      "parameter_bounds": [
+        [
+          -1.5,
+          1.5
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -1.5,
+          1.5
+        ]
+      ]
+    },
+    "validation_protocol": {
+      "equilibrium_tolerance": 1e-12,
+      "jacobian_atol": 1e-07,
+      "jacobian_rtol": 1e-05,
+      "jacobian_steps": [
+        0.0001,
+        1e-05,
+        1e-06
+      ],
+      "jacobian_required_passes": 2,
+      "level_set_safety_factor": 0.98,
+      "value_tolerance": 1e-12,
+      "decrease_tolerance": 1e-12,
+      "local_value_tolerance": 1e-10,
+      "local_gradient_tolerance": 1e-10,
+      "local_eigenvalue_tolerance": 1e-09,
+      "audit_kind": "deterministic_uniform_random",
+      "audit_region_definition": "full_sampled_sublevel_V_lt_c",
+      "audit_sample_count": 100000,
+      "audit_seed": 20260825,
+      "boundary_samples_per_edge": 2001
+    },
+    "environment": {
+      "python": "3.13.5",
+      "python_implementation": "CPython",
+      "platform_system": "Linux",
+      "platform_release": "6.18.35",
+      "machine": "x86_64",
+      "architecture": "64bit",
+      "numpy": "2.3.5",
+      "numpy_linear_algebra": {
+        "blas": {
+          "name": "scipy-openblas",
+          "version": "0.3.30",
+          "openblas configuration": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64"
+        },
+        "lapack": {
+          "name": "scipy-openblas",
+          "version": "0.3.30",
+          "openblas configuration": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64"
+        }
+      },
+      "torch": "2.10.0+cpu",
+      "matplotlib": "3.10.8"
+    }
+  },
+  "method2_quadratic": {
+    "n_seeds": 10,
+    "statistics_std_ddof": 0,
+    "mean_reported_grid_fraction": 0.4719108910891089,
+    "std_reported_grid_fraction": 0.007394429026594947,
+    "min_reported_grid_fraction": 0.4518811881188119,
+    "max_reported_grid_fraction": 0.47787128712871285,
+    "mean_frozen_audit_full_sublevel_fraction": 0.476211,
+    "audit_pass_runs": 10,
+    "enclosed_level_set_runs": 10,
+    "search_box_limited_runs": 0,
+    "mean_search_seconds": 1.7937537135999946,
+    "optimization_protocol": {
+      "budget": "full",
+      "search_limit": 1.5,
+      "coarse_resolution": 21,
+      "refinement_resolutions": [
+        21,
+        101,
+        201
+      ],
+      "optimizer": "GA",
+      "optimizer_hyperparameters": {
+        "population_size": 72,
+        "generations": 38
+      },
+      "optimizer_evaluations": [
+        2808
+      ],
+      "parameter_bounds": [
+        [
+          -1.5,
+          1.5
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -1.5,
+          1.5
+        ]
+      ]
+    },
+    "validation_protocol": {
+      "equilibrium_tolerance": 1e-12,
+      "jacobian_atol": 1e-07,
+      "jacobian_rtol": 1e-05,
+      "jacobian_steps": [
+        0.0001,
+        1e-05,
+        1e-06
+      ],
+      "jacobian_required_passes": 2,
+      "level_set_safety_factor": 0.98,
+      "value_tolerance": 1e-12,
+      "decrease_tolerance": 1e-12,
+      "local_value_tolerance": 1e-10,
+      "local_gradient_tolerance": 1e-10,
+      "local_eigenvalue_tolerance": 1e-09,
+      "audit_kind": "deterministic_uniform_random",
+      "audit_region_definition": "full_sampled_sublevel_V_lt_c",
+      "audit_sample_count": 100000,
+      "audit_seed": 20260825,
+      "boundary_samples_per_edge": 2001
+    },
+    "environment": {
+      "python": "3.13.5",
+      "python_implementation": "CPython",
+      "platform_system": "Linux",
+      "platform_release": "6.18.35",
+      "machine": "x86_64",
+      "architecture": "64bit",
+      "numpy": "2.3.5",
+      "numpy_linear_algebra": {
+        "blas": {
+          "name": "scipy-openblas",
+          "version": "0.3.30",
+          "openblas configuration": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64"
+        },
+        "lapack": {
+          "name": "scipy-openblas",
+          "version": "0.3.30",
+          "openblas configuration": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64"
+        }
+      },
+      "torch": "2.10.0+cpu",
+      "matplotlib": "3.10.8"
+    }
+  },
+  "method2_over_method1_ratio_reported_grid": 1.9079318695834917
+}

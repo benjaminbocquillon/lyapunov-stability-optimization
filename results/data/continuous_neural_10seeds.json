@@ -1,0 +1,4712 @@
+[
+  {
+    "name": "continuous_neural_tangent",
+    "seed": 0,
+    "method": 2,
+    "optimizer": "GA",
+    "candidate": "NeuralLyapunov",
+    "system_name": "tangent_continuous",
+    "budget": "full",
+    "search_limit": 1.0,
+    "coarse_resolution": 21,
+    "refinement_resolutions": [
+      21,
+      101,
+      201
+    ],
+    "audit_sample_count": 100000,
+    "audit_seed": 20260825,
+    "value_tolerance": 1e-12,
+    "decrease_tolerance": 1e-12,
+    "local_value_tolerance": 1e-10,
+    "local_gradient_tolerance": 1e-10,
+    "local_eigenvalue_tolerance": 1e-09,
+    "objective": -1.0,
+    "elapsed_s": 1.6178487410001026,
+    "optimizer_evaluations": 2808,
+    "optimizer_hyperparameters": {
+      "population_size": 72,
+      "generations": 38
+    },
+    "parameter_bounds": [
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ]
+    ],
+    "optimizer_completed": true,
+    "optimizer_message": "Completed the configured GA evaluation budget with a finite best objective.",
+    "local_valid": true,
+    "equilibrium_residual_inf": 0.0,
+    "equilibrium_tolerance": 1e-12,
+    "equilibrium_valid": true,
+    "jacobian_atol": 1e-07,
+    "jacobian_rtol": 1e-05,
+    "jacobian_steps": [
+      0.0001,
+      1e-05,
+      1e-06
+    ],
+    "jacobian_residual_inf": 3.33288951992472e-13,
+    "jacobian_tolerance": 1.0100000000003334e-05,
+    "jacobian_best_step": 1e-06,
+    "jacobian_scale_diagnostics": [
+      {
+        "step": 0.0001,
+        "residual_inf": 3.333333387089965e-09,
+        "tolerance": 1.0100000033333335e-05,
+        "valid": true
+      },
+      {
+        "step": 1e-05,
+        "residual_inf": 3.33333360913457e-11,
+        "tolerance": 1.0100000000333334e-05,
+        "valid": true
+      },
+      {
+        "step": 1e-06,
+        "residual_inf": 3.33288951992472e-13,
+        "tolerance": 1.0100000000003334e-05,
+        "valid": true
+      }
+    ],
+    "jacobian_pass_count": 3,
+    "jacobian_required_passes": 2,
+    "jacobian_valid": true,
+    "v0_abs": 0.0,
+    "grad_v0_inf": 5.551115123125783e-16,
+    "lambda_v_min": 2.495488594087061,
+    "lambda_g_max": -3.7387905897603004,
+    "validation": {
+      "local": {
+        "equilibrium_residual_inf": 0.0,
+        "equilibrium_tolerance": 1e-12,
+        "equilibrium_valid": true,
+        "jacobian_residual_inf": 3.33288951992472e-13,
+        "jacobian_tolerance": 1.0100000000003334e-05,
+        "jacobian_best_step": 1e-06,
+        "jacobian_scale_diagnostics": [
+          {
+            "step": 0.0001,
+            "residual_inf": 3.333333387089965e-09,
+            "tolerance": 1.0100000033333335e-05,
+            "valid": true
+          },
+          {
+            "step": 1e-05,
+            "residual_inf": 3.33333360913457e-11,
+            "tolerance": 1.0100000000333334e-05,
+            "valid": true
+          },
+          {
+            "step": 1e-06,
+            "residual_inf": 3.33288951992472e-13,
+            "tolerance": 1.0100000000003334e-05,
+            "valid": true
+          }
+        ],
+        "jacobian_pass_count": 3,
+        "jacobian_required_passes": 2,
+        "jacobian_valid": true,
+        "v0_abs": 0.0,
+        "grad_v0_inf": 5.551115123125783e-16,
+        "lambda_v_min": 2.495488594087061,
+        "lambda_g_max": -3.7387905897603004,
+        "value_tolerance": 1e-10,
+        "gradient_tolerance": 1e-10,
+        "eigenvalue_tolerance": 1e-09,
+        "valid": true
+      },
+      "levels": [
+        {
+          "resolution": 21,
+          "c_star": null,
+          "retained_points": 440,
+          "total_nonzero": 440,
+          "retained_fraction": 1.0,
+          "bad_v_inside": 0,
+          "bad_g_inside": 0,
+          "bad_union_inside": 0,
+          "value_tolerance": 1e-12,
+          "decrease_tolerance": 1e-12,
+          "touches_search_boundary": true,
+          "level_set_enclosed": false,
+          "search_box_limited": true,
+          "validation_status": "search_box_limited"
+        },
+        {
+          "resolution": 101,
+          "c_star": null,
+          "retained_points": 10200,
+          "total_nonzero": 10200,
+          "retained_fraction": 1.0,
+          "bad_v_inside": 0,
+          "bad_g_inside": 0,
+          "bad_union_inside": 0,
+          "value_tolerance": 1e-12,
+          "decrease_tolerance": 1e-12,
+          "touches_search_boundary": true,
+          "level_set_enclosed": false,
+          "search_box_limited": true,
+          "validation_status": "search_box_limited"
+        },
+        {
+          "resolution": 201,
+          "c_star": null,
+          "retained_points": 40400,
+          "total_nonzero": 40400,
+          "retained_fraction": 1.0,
+          "bad_v_inside": 0,
+          "bad_g_inside": 0,
+          "bad_union_inside": 0,
+          "value_tolerance": 1e-12,
+          "decrease_tolerance": 1e-12,
+          "touches_search_boundary": true,
+          "level_set_enclosed": false,
+          "search_box_limited": true,
+          "validation_status": "search_box_limited"
+        }
+      ],
+      "reported_grid": {
+        "resolution": 201,
+        "c_star": null,
+        "retained_points": 40400,
+        "total_nonzero": 40400,
+        "retained_fraction": 1.0,
+        "bad_v_inside": 0,
+        "bad_g_inside": 0,
+        "bad_union_inside": 0,
+        "value_tolerance": 1e-12,
+        "decrease_tolerance": 1e-12,
+        "touches_search_boundary": true,
+        "level_set_enclosed": false,
+        "search_box_limited": true,
+        "validation_status": "search_box_limited"
+      },
+      "refined_c_star": null,
+      "reported_c_star": null,
+      "level_set_safety_factor": 0.98,
+      "audit": {
+        "kind": "deterministic_uniform_random",
+        "region_definition": "full_sampled_sublevel_V_lt_c",
+        "sample_count": 100000,
+        "seed": 20260825,
+        "boundary_samples_per_edge": 2001,
+        "frozen_c_star": null,
+        "sampled_sublevel_points": 100000,
+        "sampled_sublevel_fraction": 1.0,
+        "bad_v_inside": 0,
+        "bad_g_inside": 0,
+        "bad_union_inside": 0,
+        "value_tolerance": 1e-12,
+        "decrease_tolerance": 1e-12,
+        "touches_search_boundary": true,
+        "level_set_enclosed": false,
+        "search_box_limited": true,
+        "validation_status": "search_box_limited"
+      },
+      "validation_status": "search_box_limited",
+      "reportable": true
+    },
+    "parameters": [
+      0.9117650876307328,
+      -1.9837149894922619,
+      -1.4463881796584017,
+      0.5105092587248328,
+      1.6707293097834022,
+      -0.5587877061775237,
+      -1.9890627244387262,
+      0.915594683607547,
+      -1.0009102557151264,
+      0.29002379706083703,
+      0.7530969090345293,
+      -1.904992301462984,
+      -1.079530738079605,
+      -0.39198422098404817,
+      0.49934349984910614,
+      -1.1872936615652092,
+      1.4809628239441348,
+      -0.23246514007903962,
+      -1.7642287289734877,
+      -0.18102526546263087,
+      -0.9729621214648972,
+      0.6014548103405263,
+      1.3839470295829215,
+      -0.7561667196338755,
+      -0.2510248427476797,
+      1.8035040200602668,
+      -0.09765316951002634,
+      0.3310778755080955,
+      -1.0628200098993228,
+      1.2610988461217194,
+      -0.5821804898052497,
+      0.796690826369706,
+      -0.8508922599440772,
+      -0.8987654763548177,
+      0.37574244021502007,
+      1.6083279935820438,
+      0.0034598711926641657,
+      -1.8074588825310147,
+      1.6021341125773074,
+      0.8864678349605413,
+      0.2100329610884836,
+      -0.7299656062539783,
+      1.507472103114541,
+      -1.1135578086020568,
+      -0.4666792925901966,
+      2.0,
+      -1.4170673129127032,
+      -0.20589705089121718
+    ],
+    "environment": {
+      "python": "3.13.5",
+      "python_implementation": "CPython",
+      "platform_system": "Linux",
+      "platform_release": "6.18.35",
+      "machine": "x86_64",
+      "architecture": "64bit",
+      "numpy": "2.3.5",
+      "numpy_linear_algebra": {
+        "blas": {
+          "name": "scipy-openblas",
+          "version": "0.3.30",
+          "openblas configuration": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64"
+        },
+        "lapack": {
+          "name": "scipy-openblas",
+          "version": "0.3.30",
+          "openblas configuration": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64"
+        }
+      },
+      "torch": "2.10.0+cpu",
+      "matplotlib": "3.10.8"
+    }
+  },
+  {
+    "name": "continuous_neural_tangent",
+    "seed": 1,
+    "method": 2,
+    "optimizer": "GA",
+    "candidate": "NeuralLyapunov",
+    "system_name": "tangent_continuous",
+    "budget": "full",
+    "search_limit": 1.0,
+    "coarse_resolution": 21,
+    "refinement_resolutions": [
+      21,
+      101,
+      201
+    ],
+    "audit_sample_count": 100000,
+    "audit_seed": 20260825,
+    "value_tolerance": 1e-12,
+    "decrease_tolerance": 1e-12,
+    "local_value_tolerance": 1e-10,
+    "local_gradient_tolerance": 1e-10,
+    "local_eigenvalue_tolerance": 1e-09,
+    "objective": -1.0,
+    "elapsed_s": 3.2274664520000442,
+    "optimizer_evaluations": 2808,
+    "optimizer_hyperparameters": {
+      "population_size": 72,
+      "generations": 38
+    },
+    "parameter_bounds": [
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ]
+    ],
+    "optimizer_completed": true,
+    "optimizer_message": "Completed the configured GA evaluation budget with a finite best objective.",
+    "local_valid": true,
+    "equilibrium_residual_inf": 0.0,
+    "equilibrium_tolerance": 1e-12,
+    "equilibrium_valid": true,
+    "jacobian_atol": 1e-07,
+    "jacobian_rtol": 1e-05,
+    "jacobian_steps": [
+      0.0001,
+      1e-05,
+      1e-06
+    ],
+    "jacobian_residual_inf": 3.33288951992472e-13,
+    "jacobian_tolerance": 1.0100000000003334e-05,
+    "jacobian_best_step": 1e-06,
+    "jacobian_scale_diagnostics": [
+      {
+        "step": 0.0001,
+        "residual_inf": 3.333333387089965e-09,
+        "tolerance": 1.0100000033333335e-05,
+        "valid": true
+      },
+      {
+        "step": 1e-05,
+        "residual_inf": 3.33333360913457e-11,
+        "tolerance": 1.0100000000333334e-05,
+        "valid": true
+      },
+      {
+        "step": 1e-06,
+        "residual_inf": 3.33288951992472e-13,
+        "tolerance": 1.0100000000003334e-05,
+        "valid": true
+      }
+    ],
+    "jacobian_pass_count": 3,
+    "jacobian_required_passes": 2,
+    "jacobian_valid": true,
+    "v0_abs": 0.0,
+    "grad_v0_inf": 4.440892098500626e-16,
+    "lambda_v_min": 1.018578910515125,
+    "lambda_g_max": -1.422681565338844,
+    "validation": {
+      "local": {
+        "equilibrium_residual_inf": 0.0,
+        "equilibrium_tolerance": 1e-12,
+        "equilibrium_valid": true,
+        "jacobian_residual_inf": 3.33288951992472e-13,
+        "jacobian_tolerance": 1.0100000000003334e-05,
+        "jacobian_best_step": 1e-06,
+        "jacobian_scale_diagnostics": [
+          {
+            "step": 0.0001,
+            "residual_inf": 3.333333387089965e-09,
+            "tolerance": 1.0100000033333335e-05,
+            "valid": true
+          },
+          {
+            "step": 1e-05,
+            "residual_inf": 3.33333360913457e-11,
+            "tolerance": 1.0100000000333334e-05,
+            "valid": true
+          },
+          {
+            "step": 1e-06,
+            "residual_inf": 3.33288951992472e-13,
+            "tolerance": 1.0100000000003334e-05,
+            "valid": true
+          }
+        ],
+        "jacobian_pass_count": 3,
+        "jacobian_required_passes": 2,
+        "jacobian_valid": true,
+        "v0_abs": 0.0,
+        "grad_v0_inf": 4.440892098500626e-16,
+        "lambda_v_min": 1.018578910515125,
+        "lambda_g_max": -1.422681565338844,
+        "value_tolerance": 1e-10,
+        "gradient_tolerance": 1e-10,
+        "eigenvalue_tolerance": 1e-09,
+        "valid": true
+      },
+      "levels": [
+        {
+          "resolution": 21,
+          "c_star": null,
+          "retained_points": 440,
+          "total_nonzero": 440,
+          "retained_fraction": 1.0,
+          "bad_v_inside": 0,
+          "bad_g_inside": 0,
+          "bad_union_inside": 0,
+          "value_tolerance": 1e-12,
+          "decrease_tolerance": 1e-12,
+          "touches_search_boundary": true,
+          "level_set_enclosed": false,
+          "search_box_limited": true,
+          "validation_status": "search_box_limited"
+        },
+        {
+          "resolution": 101,
+          "c_star": null,
+          "retained_points": 10200,
+          "total_nonzero": 10200,
+          "retained_fraction": 1.0,
+          "bad_v_inside": 0,
+          "bad_g_inside": 0,
+          "bad_union_inside": 0,
+          "value_tolerance": 1e-12,
+          "decrease_tolerance": 1e-12,
+          "touches_search_boundary": true,
+          "level_set_enclosed": false,
+          "search_box_limited": true,
+          "validation_status": "search_box_limited"
+        },
+        {
+          "resolution": 201,
+          "c_star": null,
+          "retained_points": 40400,
+          "total_nonzero": 40400,
+          "retained_fraction": 1.0,
+          "bad_v_inside": 0,
+          "bad_g_inside": 0,
+          "bad_union_inside": 0,
+          "value_tolerance": 1e-12,
+          "decrease_tolerance": 1e-12,
+          "touches_search_boundary": true,
+          "level_set_enclosed": false,
+          "search_box_limited": true,
+          "validation_status": "search_box_limited"
+        }
+      ],
+      "reported_grid": {
+        "resolution": 201,
+        "c_star": null,
+        "retained_points": 40400,
+        "total_nonzero": 40400,
+        "retained_fraction": 1.0,
+        "bad_v_inside": 0,
+        "bad_g_inside": 0,
+        "bad_union_inside": 0,
+        "value_tolerance": 1e-12,
+        "decrease_tolerance": 1e-12,
+        "touches_search_boundary": true,
+        "level_set_enclosed": false,
+        "search_box_limited": true,
+        "validation_status": "search_box_limited"
+      },
+      "refined_c_star": null,
+      "reported_c_star": null,
+      "level_set_safety_factor": 0.98,
+      "audit": {
+        "kind": "deterministic_uniform_random",
+        "region_definition": "full_sampled_sublevel_V_lt_c",
+        "sample_count": 100000,
+        "seed": 20260825,
+        "boundary_samples_per_edge": 2001,
+        "frozen_c_star": null,
+        "sampled_sublevel_points": 100000,
+        "sampled_sublevel_fraction": 1.0,
+        "bad_v_inside": 0,
+        "bad_g_inside": 0,
+        "bad_union_inside": 0,
+        "value_tolerance": 1e-12,
+        "decrease_tolerance": 1e-12,
+        "touches_search_boundary": true,
+        "level_set_enclosed": false,
+        "search_box_limited": true,
+        "validation_status": "search_box_limited"
+      },
+      "validation_status": "search_box_limited",
+      "reportable": true
+    },
+    "parameters": [
+      0.6744238014723707,
+      -0.6994662522419324,
+      1.519211266301355,
+      -1.4768386324217166,
+      -1.702285792005637,
+      -0.4181112457664753,
+      -1.3670579880430727,
+      0.19977244056279408,
+      -0.2656654439095134,
+      -1.906717299626441,
+      -1.026288056939551,
+      -1.3882117862020023,
+      -1.2857692070529438,
+      1.945906025667163,
+      0.32106796059243914,
+      1.1145948834678236,
+      -0.458694529632508,
+      -1.2764513202229706,
+      -0.6573421493034335,
+      0.7832877772129176,
+      -0.34898058028286405,
+      -1.9592621462774695,
+      0.2220019511953648,
+      0.0464981726548106,
+      0.725557034142688,
+      -1.888321794956521,
+      1.5546306659089604,
+      -0.1528969517783989,
+      -0.556092689929935,
+      -0.8439674857229518,
+      1.3991115678155155,
+      -0.9399112010334507,
+      -0.7997572995643187,
+      1.562198479670708,
+      -0.12081224055086359,
+      -1.8072446688504606,
+      -1.513088043018879,
+      1.0151187500283956,
+      -0.697398124891083,
+      -0.7819787820944608,
+      -0.8189958637887886,
+      1.8908835202201262,
+      -0.056878058723247804,
+      1.583517406338741,
+      1.178085825641428,
+      1.150933831888854,
+      1.1081716254843328,
+      -0.7761572880230379
+    ],
+    "environment": {
+      "python": "3.13.5",
+      "python_implementation": "CPython",
+      "platform_system": "Linux",
+      "platform_release": "6.18.35",
+      "machine": "x86_64",
+      "architecture": "64bit",
+      "numpy": "2.3.5",
+      "numpy_linear_algebra": {
+        "blas": {
+          "name": "scipy-openblas",
+          "version": "0.3.30",
+          "openblas configuration": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64"
+        },
+        "lapack": {
+          "name": "scipy-openblas",
+          "version": "0.3.30",
+          "openblas configuration": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64"
+        }
+      },
+      "torch": "2.10.0+cpu",
+      "matplotlib": "3.10.8"
+    }
+  },
+  {
+    "name": "continuous_neural_tangent",
+    "seed": 2,
+    "method": 2,
+    "optimizer": "GA",
+    "candidate": "NeuralLyapunov",
+    "system_name": "tangent_continuous",
+    "budget": "full",
+    "search_limit": 1.0,
+    "coarse_resolution": 21,
+    "refinement_resolutions": [
+      21,
+      101,
+      201
+    ],
+    "audit_sample_count": 100000,
+    "audit_seed": 20260825,
+    "value_tolerance": 1e-12,
+    "decrease_tolerance": 1e-12,
+    "local_value_tolerance": 1e-10,
+    "local_gradient_tolerance": 1e-10,
+    "local_eigenvalue_tolerance": 1e-09,
+    "objective": -1.0,
+    "elapsed_s": 1.678876239000033,
+    "optimizer_evaluations": 2808,
+    "optimizer_hyperparameters": {
+      "population_size": 72,
+      "generations": 38
+    },
+    "parameter_bounds": [
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ]
+    ],
+    "optimizer_completed": true,
+    "optimizer_message": "Completed the configured GA evaluation budget with a finite best objective.",
+    "local_valid": true,
+    "equilibrium_residual_inf": 0.0,
+    "equilibrium_tolerance": 1e-12,
+    "equilibrium_valid": true,
+    "jacobian_atol": 1e-07,
+    "jacobian_rtol": 1e-05,
+    "jacobian_steps": [
+      0.0001,
+      1e-05,
+      1e-06
+    ],
+    "jacobian_residual_inf": 3.33288951992472e-13,
+    "jacobian_tolerance": 1.0100000000003334e-05,
+    "jacobian_best_step": 1e-06,
+    "jacobian_scale_diagnostics": [
+      {
+        "step": 0.0001,
+        "residual_inf": 3.333333387089965e-09,
+        "tolerance": 1.0100000033333335e-05,
+        "valid": true
+      },
+      {
+        "step": 1e-05,
+        "residual_inf": 3.33333360913457e-11,
+        "tolerance": 1.0100000000333334e-05,
+        "valid": true
+      },
+      {
+        "step": 1e-06,
+        "residual_inf": 3.33288951992472e-13,
+        "tolerance": 1.0100000000003334e-05,
+        "valid": true
+      }
+    ],
+    "jacobian_pass_count": 3,
+    "jacobian_required_passes": 2,
+    "jacobian_valid": true,
+    "v0_abs": 0.0,
+    "grad_v0_inf": 8.187894806610529e-16,
+    "lambda_v_min": 0.42723794375009005,
+    "lambda_g_max": -0.999702418016043,
+    "validation": {
+      "local": {
+        "equilibrium_residual_inf": 0.0,
+        "equilibrium_tolerance": 1e-12,
+        "equilibrium_valid": true,
+        "jacobian_residual_inf": 3.33288951992472e-13,
+        "jacobian_tolerance": 1.0100000000003334e-05,
+        "jacobian_best_step": 1e-06,
+        "jacobian_scale_diagnostics": [
+          {
+            "step": 0.0001,
+            "residual_inf": 3.333333387089965e-09,
+            "tolerance": 1.0100000033333335e-05,
+            "valid": true
+          },
+          {
+            "step": 1e-05,
+            "residual_inf": 3.33333360913457e-11,
+            "tolerance": 1.0100000000333334e-05,
+            "valid": true
+          },
+          {
+            "step": 1e-06,
+            "residual_inf": 3.33288951992472e-13,
+            "tolerance": 1.0100000000003334e-05,
+            "valid": true
+          }
+        ],
+        "jacobian_pass_count": 3,
+        "jacobian_required_passes": 2,
+        "jacobian_valid": true,
+        "v0_abs": 0.0,
+        "grad_v0_inf": 8.187894806610529e-16,
+        "lambda_v_min": 0.42723794375009005,
+        "lambda_g_max": -0.999702418016043,
+        "value_tolerance": 1e-10,
+        "gradient_tolerance": 1e-10,
+        "eigenvalue_tolerance": 1e-09,
+        "valid": true
+      },
+      "levels": [
+        {
+          "resolution": 21,
+          "c_star": null,
+          "retained_points": 440,
+          "total_nonzero": 440,
+          "retained_fraction": 1.0,
+          "bad_v_inside": 0,
+          "bad_g_inside": 0,
+          "bad_union_inside": 0,
+          "value_tolerance": 1e-12,
+          "decrease_tolerance": 1e-12,
+          "touches_search_boundary": true,
+          "level_set_enclosed": false,
+          "search_box_limited": true,
+          "validation_status": "search_box_limited"
+        },
+        {
+          "resolution": 101,
+          "c_star": null,
+          "retained_points": 10200,
+          "total_nonzero": 10200,
+          "retained_fraction": 1.0,
+          "bad_v_inside": 0,
+          "bad_g_inside": 0,
+          "bad_union_inside": 0,
+          "value_tolerance": 1e-12,
+          "decrease_tolerance": 1e-12,
+          "touches_search_boundary": true,
+          "level_set_enclosed": false,
+          "search_box_limited": true,
+          "validation_status": "search_box_limited"
+        },
+        {
+          "resolution": 201,
+          "c_star": null,
+          "retained_points": 40400,
+          "total_nonzero": 40400,
+          "retained_fraction": 1.0,
+          "bad_v_inside": 0,
+          "bad_g_inside": 0,
+          "bad_union_inside": 0,
+          "value_tolerance": 1e-12,
+          "decrease_tolerance": 1e-12,
+          "touches_search_boundary": true,
+          "level_set_enclosed": false,
+          "search_box_limited": true,
+          "validation_status": "search_box_limited"
+        }
+      ],
+      "reported_grid": {
+        "resolution": 201,
+        "c_star": null,
+        "retained_points": 40400,
+        "total_nonzero": 40400,
+        "retained_fraction": 1.0,
+        "bad_v_inside": 0,
+        "bad_g_inside": 0,
+        "bad_union_inside": 0,
+        "value_tolerance": 1e-12,
+        "decrease_tolerance": 1e-12,
+        "touches_search_boundary": true,
+        "level_set_enclosed": false,
+        "search_box_limited": true,
+        "validation_status": "search_box_limited"
+      },
+      "refined_c_star": null,
+      "reported_c_star": null,
+      "level_set_safety_factor": 0.98,
+      "audit": {
+        "kind": "deterministic_uniform_random",
+        "region_definition": "full_sampled_sublevel_V_lt_c",
+        "sample_count": 100000,
+        "seed": 20260825,
+        "boundary_samples_per_edge": 2001,
+        "frozen_c_star": null,
+        "sampled_sublevel_points": 100000,
+        "sampled_sublevel_fraction": 1.0,
+        "bad_v_inside": 0,
+        "bad_g_inside": 0,
+        "bad_union_inside": 0,
+        "value_tolerance": 1e-12,
+        "decrease_tolerance": 1e-12,
+        "touches_search_boundary": true,
+        "level_set_enclosed": false,
+        "search_box_limited": true,
+        "validation_status": "search_box_limited"
+      },
+      "validation_status": "search_box_limited",
+      "reportable": true
+    },
+    "parameters": [
+      -1.810236123404915,
+      -0.5978113874912621,
+      0.5973108673846701,
+      0.6067842795864056,
+      -0.49353206061379984,
+      0.025887555749114832,
+      -0.9617606531480254,
+      -0.2866602406190879,
+      -0.3152760480379978,
+      -1.5457180739866714,
+      0.7299668290887155,
+      -1.0697001219141407,
+      0.07640446484574148,
+      0.5431315099017983,
+      1.065871385439891,
+      0.2945618258756905,
+      1.349523045573072,
+      0.6260542717775875,
+      -0.9571777880851213,
+      -0.01877715726466395,
+      -0.5659095895478385,
+      0.1858399255151449,
+      1.1160067583297826,
+      -1.7018049671345465,
+      -0.8616929823589072,
+      -1.5693094044058336,
+      -0.5066786161075912,
+      -0.1945744304187345,
+      -0.3859829575097008,
+      1.5255598682160625,
+      0.8849941498214198,
+      -2.0,
+      1.5015893857193932,
+      -0.06055876365111634,
+      -0.9510674313274419,
+      1.7817896930863417,
+      1.570880653277454,
+      -0.6802121849880229,
+      2.0,
+      0.18353854787021445,
+      -1.9664110921329265,
+      -0.8377933380897077,
+      -0.05498806850416707,
+      1.5200233723622474,
+      -0.38669587084782003,
+      -0.7621269316310059,
+      1.0082566438566976,
+      -0.8060285738020183
+    ],
+    "environment": {
+      "python": "3.13.5",
+      "python_implementation": "CPython",
+      "platform_system": "Linux",
+      "platform_release": "6.18.35",
+      "machine": "x86_64",
+      "architecture": "64bit",
+      "numpy": "2.3.5",
+      "numpy_linear_algebra": {
+        "blas": {
+          "name": "scipy-openblas",
+          "version": "0.3.30",
+          "openblas configuration": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64"
+        },
+        "lapack": {
+          "name": "scipy-openblas",
+          "version": "0.3.30",
+          "openblas configuration": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64"
+        }
+      },
+      "torch": "2.10.0+cpu",
+      "matplotlib": "3.10.8"
+    }
+  },
+  {
+    "name": "continuous_neural_tangent",
+    "seed": 3,
+    "method": 2,
+    "optimizer": "GA",
+    "candidate": "NeuralLyapunov",
+    "system_name": "tangent_continuous",
+    "budget": "full",
+    "search_limit": 1.0,
+    "coarse_resolution": 21,
+    "refinement_resolutions": [
+      21,
+      101,
+      201
+    ],
+    "audit_sample_count": 100000,
+    "audit_seed": 20260825,
+    "value_tolerance": 1e-12,
+    "decrease_tolerance": 1e-12,
+    "local_value_tolerance": 1e-10,
+    "local_gradient_tolerance": 1e-10,
+    "local_eigenvalue_tolerance": 1e-09,
+    "objective": -1.0,
+    "elapsed_s": 3.273763559000031,
+    "optimizer_evaluations": 2808,
+    "optimizer_hyperparameters": {
+      "population_size": 72,
+      "generations": 38
+    },
+    "parameter_bounds": [
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ]
+    ],
+    "optimizer_completed": true,
+    "optimizer_message": "Completed the configured GA evaluation budget with a finite best objective.",
+    "local_valid": true,
+    "equilibrium_residual_inf": 0.0,
+    "equilibrium_tolerance": 1e-12,
+    "equilibrium_valid": true,
+    "jacobian_atol": 1e-07,
+    "jacobian_rtol": 1e-05,
+    "jacobian_steps": [
+      0.0001,
+      1e-05,
+      1e-06
+    ],
+    "jacobian_residual_inf": 3.33288951992472e-13,
+    "jacobian_tolerance": 1.0100000000003334e-05,
+    "jacobian_best_step": 1e-06,
+    "jacobian_scale_diagnostics": [
+      {
+        "step": 0.0001,
+        "residual_inf": 3.333333387089965e-09,
+        "tolerance": 1.0100000033333335e-05,
+        "valid": true
+      },
+      {
+        "step": 1e-05,
+        "residual_inf": 3.33333360913457e-11,
+        "tolerance": 1.0100000000333334e-05,
+        "valid": true
+      },
+      {
+        "step": 1e-06,
+        "residual_inf": 3.33288951992472e-13,
+        "tolerance": 1.0100000000003334e-05,
+        "valid": true
+      }
+    ],
+    "jacobian_pass_count": 3,
+    "jacobian_required_passes": 2,
+    "jacobian_valid": true,
+    "v0_abs": 0.0,
+    "grad_v0_inf": 9.43689570931383e-16,
+    "lambda_v_min": 0.4988138296922631,
+    "lambda_g_max": -0.7921551249583414,
+    "validation": {
+      "local": {
+        "equilibrium_residual_inf": 0.0,
+        "equilibrium_tolerance": 1e-12,
+        "equilibrium_valid": true,
+        "jacobian_residual_inf": 3.33288951992472e-13,
+        "jacobian_tolerance": 1.0100000000003334e-05,
+        "jacobian_best_step": 1e-06,
+        "jacobian_scale_diagnostics": [
+          {
+            "step": 0.0001,
+            "residual_inf": 3.333333387089965e-09,
+            "tolerance": 1.0100000033333335e-05,
+            "valid": true
+          },
+          {
+            "step": 1e-05,
+            "residual_inf": 3.33333360913457e-11,
+            "tolerance": 1.0100000000333334e-05,
+            "valid": true
+          },
+          {
+            "step": 1e-06,
+            "residual_inf": 3.33288951992472e-13,
+            "tolerance": 1.0100000000003334e-05,
+            "valid": true
+          }
+        ],
+        "jacobian_pass_count": 3,
+        "jacobian_required_passes": 2,
+        "jacobian_valid": true,
+        "v0_abs": 0.0,
+        "grad_v0_inf": 9.43689570931383e-16,
+        "lambda_v_min": 0.4988138296922631,
+        "lambda_g_max": -0.7921551249583414,
+        "value_tolerance": 1e-10,
+        "gradient_tolerance": 1e-10,
+        "eigenvalue_tolerance": 1e-09,
+        "valid": true
+      },
+      "levels": [
+        {
+          "resolution": 21,
+          "c_star": null,
+          "retained_points": 440,
+          "total_nonzero": 440,
+          "retained_fraction": 1.0,
+          "bad_v_inside": 0,
+          "bad_g_inside": 0,
+          "bad_union_inside": 0,
+          "value_tolerance": 1e-12,
+          "decrease_tolerance": 1e-12,
+          "touches_search_boundary": true,
+          "level_set_enclosed": false,
+          "search_box_limited": true,
+          "validation_status": "search_box_limited"
+        },
+        {
+          "resolution": 101,
+          "c_star": null,
+          "retained_points": 10200,
+          "total_nonzero": 10200,
+          "retained_fraction": 1.0,
+          "bad_v_inside": 0,
+          "bad_g_inside": 0,
+          "bad_union_inside": 0,
+          "value_tolerance": 1e-12,
+          "decrease_tolerance": 1e-12,
+          "touches_search_boundary": true,
+          "level_set_enclosed": false,
+          "search_box_limited": true,
+          "validation_status": "search_box_limited"
+        },
+        {
+          "resolution": 201,
+          "c_star": null,
+          "retained_points": 40400,
+          "total_nonzero": 40400,
+          "retained_fraction": 1.0,
+          "bad_v_inside": 0,
+          "bad_g_inside": 0,
+          "bad_union_inside": 0,
+          "value_tolerance": 1e-12,
+          "decrease_tolerance": 1e-12,
+          "touches_search_boundary": true,
+          "level_set_enclosed": false,
+          "search_box_limited": true,
+          "validation_status": "search_box_limited"
+        }
+      ],
+      "reported_grid": {
+        "resolution": 201,
+        "c_star": null,
+        "retained_points": 40400,
+        "total_nonzero": 40400,
+        "retained_fraction": 1.0,
+        "bad_v_inside": 0,
+        "bad_g_inside": 0,
+        "bad_union_inside": 0,
+        "value_tolerance": 1e-12,
+        "decrease_tolerance": 1e-12,
+        "touches_search_boundary": true,
+        "level_set_enclosed": false,
+        "search_box_limited": true,
+        "validation_status": "search_box_limited"
+      },
+      "refined_c_star": null,
+      "reported_c_star": null,
+      "level_set_safety_factor": 0.98,
+      "audit": {
+        "kind": "deterministic_uniform_random",
+        "region_definition": "full_sampled_sublevel_V_lt_c",
+        "sample_count": 100000,
+        "seed": 20260825,
+        "boundary_samples_per_edge": 2001,
+        "frozen_c_star": null,
+        "sampled_sublevel_points": 100000,
+        "sampled_sublevel_fraction": 1.0,
+        "bad_v_inside": 0,
+        "bad_g_inside": 0,
+        "bad_union_inside": 0,
+        "value_tolerance": 1e-12,
+        "decrease_tolerance": 1e-12,
+        "touches_search_boundary": true,
+        "level_set_enclosed": false,
+        "search_box_limited": true,
+        "validation_status": "search_box_limited"
+      },
+      "validation_status": "search_box_limited",
+      "reportable": true
+    },
+    "parameters": [
+      -0.8167476786184036,
+      -0.4616344411852155,
+      -1.3362116757303648,
+      0.5677619826615571,
+      -0.8226033886969544,
+      1.283447079654583,
+      0.3632820218393896,
+      0.07349462973916664,
+      -0.5986742633945689,
+      -1.0585218981193556,
+      0.7979372360814896,
+      -0.569941833748989,
+      -0.12536657791781775,
+      -0.9257484027001303,
+      -1.7459326957254397,
+      -1.1258296976662614,
+      -1.0695606268257474,
+      -2.0,
+      -0.9295466805664777,
+      1.1590062623154158,
+      1.0726512698938544,
+      -0.09670755578655232,
+      -1.7004208706090245,
+      -0.2576871757351884,
+      -0.9012079590149514,
+      1.246352736779621,
+      -1.821985124333899,
+      -0.6596866103352979,
+      -0.9215796645540695,
+      2.0,
+      0.8679323321075636,
+      -1.627569863755062,
+      1.4318483502503687,
+      -2.0,
+      -0.742437830142611,
+      2.0,
+      -0.05566046201672786,
+      1.0257419042677984,
+      0.5071822580500617,
+      -1.5354012872308573,
+      0.07122721885470895,
+      -0.490944165611743,
+      -0.5354886187400341,
+      0.7030620354744412,
+      -0.4699266876826555,
+      0.8517273537774638,
+      -1.2157503389169337,
+      -0.15873278139820468
+    ],
+    "environment": {
+      "python": "3.13.5",
+      "python_implementation": "CPython",
+      "platform_system": "Linux",
+      "platform_release": "6.18.35",
+      "machine": "x86_64",
+      "architecture": "64bit",
+      "numpy": "2.3.5",
+      "numpy_linear_algebra": {
+        "blas": {
+          "name": "scipy-openblas",
+          "version": "0.3.30",
+          "openblas configuration": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64"
+        },
+        "lapack": {
+          "name": "scipy-openblas",
+          "version": "0.3.30",
+          "openblas configuration": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64"
+        }
+      },
+      "torch": "2.10.0+cpu",
+      "matplotlib": "3.10.8"
+    }
+  },
+  {
+    "name": "continuous_neural_tangent",
+    "seed": 4,
+    "method": 2,
+    "optimizer": "GA",
+    "candidate": "NeuralLyapunov",
+    "system_name": "tangent_continuous",
+    "budget": "full",
+    "search_limit": 1.0,
+    "coarse_resolution": 21,
+    "refinement_resolutions": [
+      21,
+      101,
+      201
+    ],
+    "audit_sample_count": 100000,
+    "audit_seed": 20260825,
+    "value_tolerance": 1e-12,
+    "decrease_tolerance": 1e-12,
+    "local_value_tolerance": 1e-10,
+    "local_gradient_tolerance": 1e-10,
+    "local_eigenvalue_tolerance": 1e-09,
+    "objective": -1.0,
+    "elapsed_s": 2.0575426399999515,
+    "optimizer_evaluations": 2808,
+    "optimizer_hyperparameters": {
+      "population_size": 72,
+      "generations": 38
+    },
+    "parameter_bounds": [
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ]
+    ],
+    "optimizer_completed": true,
+    "optimizer_message": "Completed the configured GA evaluation budget with a finite best objective.",
+    "local_valid": true,
+    "equilibrium_residual_inf": 0.0,
+    "equilibrium_tolerance": 1e-12,
+    "equilibrium_valid": true,
+    "jacobian_atol": 1e-07,
+    "jacobian_rtol": 1e-05,
+    "jacobian_steps": [
+      0.0001,
+      1e-05,
+      1e-06
+    ],
+    "jacobian_residual_inf": 3.33288951992472e-13,
+    "jacobian_tolerance": 1.0100000000003334e-05,
+    "jacobian_best_step": 1e-06,
+    "jacobian_scale_diagnostics": [
+      {
+        "step": 0.0001,
+        "residual_inf": 3.333333387089965e-09,
+        "tolerance": 1.0100000033333335e-05,
+        "valid": true
+      },
+      {
+        "step": 1e-05,
+        "residual_inf": 3.33333360913457e-11,
+        "tolerance": 1.0100000000333334e-05,
+        "valid": true
+      },
+      {
+        "step": 1e-06,
+        "residual_inf": 3.33288951992472e-13,
+        "tolerance": 1.0100000000003334e-05,
+        "valid": true
+      }
+    ],
+    "jacobian_pass_count": 3,
+    "jacobian_required_passes": 2,
+    "jacobian_valid": true,
+    "v0_abs": 0.0,
+    "grad_v0_inf": 3.3306690738754696e-16,
+    "lambda_v_min": 8.109443070227067,
+    "lambda_g_max": -7.548964337318935,
+    "validation": {
+      "local": {
+        "equilibrium_residual_inf": 0.0,
+        "equilibrium_tolerance": 1e-12,
+        "equilibrium_valid": true,
+        "jacobian_residual_inf": 3.33288951992472e-13,
+        "jacobian_tolerance": 1.0100000000003334e-05,
+        "jacobian_best_step": 1e-06,
+        "jacobian_scale_diagnostics": [
+          {
+            "step": 0.0001,
+            "residual_inf": 3.333333387089965e-09,
+            "tolerance": 1.0100000033333335e-05,
+            "valid": true
+          },
+          {
+            "step": 1e-05,
+            "residual_inf": 3.33333360913457e-11,
+            "tolerance": 1.0100000000333334e-05,
+            "valid": true
+          },
+          {
+            "step": 1e-06,
+            "residual_inf": 3.33288951992472e-13,
+            "tolerance": 1.0100000000003334e-05,
+            "valid": true
+          }
+        ],
+        "jacobian_pass_count": 3,
+        "jacobian_required_passes": 2,
+        "jacobian_valid": true,
+        "v0_abs": 0.0,
+        "grad_v0_inf": 3.3306690738754696e-16,
+        "lambda_v_min": 8.109443070227067,
+        "lambda_g_max": -7.548964337318935,
+        "value_tolerance": 1e-10,
+        "gradient_tolerance": 1e-10,
+        "eigenvalue_tolerance": 1e-09,
+        "valid": true
+      },
+      "levels": [
+        {
+          "resolution": 21,
+          "c_star": null,
+          "retained_points": 440,
+          "total_nonzero": 440,
+          "retained_fraction": 1.0,
+          "bad_v_inside": 0,
+          "bad_g_inside": 0,
+          "bad_union_inside": 0,
+          "value_tolerance": 1e-12,
+          "decrease_tolerance": 1e-12,
+          "touches_search_boundary": true,
+          "level_set_enclosed": false,
+          "search_box_limited": true,
+          "validation_status": "search_box_limited"
+        },
+        {
+          "resolution": 101,
+          "c_star": null,
+          "retained_points": 10200,
+          "total_nonzero": 10200,
+          "retained_fraction": 1.0,
+          "bad_v_inside": 0,
+          "bad_g_inside": 0,
+          "bad_union_inside": 0,
+          "value_tolerance": 1e-12,
+          "decrease_tolerance": 1e-12,
+          "touches_search_boundary": true,
+          "level_set_enclosed": false,
+          "search_box_limited": true,
+          "validation_status": "search_box_limited"
+        },
+        {
+          "resolution": 201,
+          "c_star": null,
+          "retained_points": 40400,
+          "total_nonzero": 40400,
+          "retained_fraction": 1.0,
+          "bad_v_inside": 0,
+          "bad_g_inside": 0,
+          "bad_union_inside": 0,
+          "value_tolerance": 1e-12,
+          "decrease_tolerance": 1e-12,
+          "touches_search_boundary": true,
+          "level_set_enclosed": false,
+          "search_box_limited": true,
+          "validation_status": "search_box_limited"
+        }
+      ],
+      "reported_grid": {
+        "resolution": 201,
+        "c_star": null,
+        "retained_points": 40400,
+        "total_nonzero": 40400,
+        "retained_fraction": 1.0,
+        "bad_v_inside": 0,
+        "bad_g_inside": 0,
+        "bad_union_inside": 0,
+        "value_tolerance": 1e-12,
+        "decrease_tolerance": 1e-12,
+        "touches_search_boundary": true,
+        "level_set_enclosed": false,
+        "search_box_limited": true,
+        "validation_status": "search_box_limited"
+      },
+      "refined_c_star": null,
+      "reported_c_star": null,
+      "level_set_safety_factor": 0.98,
+      "audit": {
+        "kind": "deterministic_uniform_random",
+        "region_definition": "full_sampled_sublevel_V_lt_c",
+        "sample_count": 100000,
+        "seed": 20260825,
+        "boundary_samples_per_edge": 2001,
+        "frozen_c_star": null,
+        "sampled_sublevel_points": 100000,
+        "sampled_sublevel_fraction": 1.0,
+        "bad_v_inside": 0,
+        "bad_g_inside": 0,
+        "bad_union_inside": 0,
+        "value_tolerance": 1e-12,
+        "decrease_tolerance": 1e-12,
+        "touches_search_boundary": true,
+        "level_set_enclosed": false,
+        "search_box_limited": true,
+        "validation_status": "search_box_limited"
+      },
+      "validation_status": "search_box_limited",
+      "reportable": true
+    },
+    "parameters": [
+      -0.5328746905213722,
+      -1.9260173064714863,
+      1.2097882068002228,
+      1.31029441676765,
+      -1.8879084207179235,
+      -0.4556921081431393,
+      0.36343548115455393,
+      -1.1366386882563368,
+      1.2781934310696457,
+      -1.4145626269658744,
+      0.2081445465698728,
+      1.5641315791678156,
+      1.3305119460239534,
+      -1.4957387787836773,
+      -0.9830638444925595,
+      -1.717291176513506,
+      -0.6066029839746703,
+      1.899801746397829,
+      -1.9088480165284447,
+      -0.6365834109630351,
+      -0.41661082567043195,
+      -0.15623882409638723,
+      -0.8372911895605455,
+      0.5645909655589598,
+      -1.4455133061733862,
+      0.9245902717868435,
+      -0.15948923841351936,
+      0.6113603636444962,
+      0.8994296847783647,
+      -0.5286773274455983,
+      -0.682533672952538,
+      1.1629970465819532,
+      -0.34022146244022533,
+      0.04406753486093162,
+      0.44985237810943257,
+      -1.1408753586159892,
+      1.351233670325302,
+      -1.6750840758622751,
+      1.809123852569031,
+      0.6014046331231118,
+      -1.149468749687387,
+      1.143706357846026,
+      1.274254809446878,
+      -0.21429670508420307,
+      0.584636472250363,
+      -1.8331066933398414,
+      -0.07735157743107379,
+      1.8773082861993804
+    ],
+    "environment": {
+      "python": "3.13.5",
+      "python_implementation": "CPython",
+      "platform_system": "Linux",
+      "platform_release": "6.18.35",
+      "machine": "x86_64",
+      "architecture": "64bit",
+      "numpy": "2.3.5",
+      "numpy_linear_algebra": {
+        "blas": {
+          "name": "scipy-openblas",
+          "version": "0.3.30",
+          "openblas configuration": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64"
+        },
+        "lapack": {
+          "name": "scipy-openblas",
+          "version": "0.3.30",
+          "openblas configuration": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64"
+        }
+      },
+      "torch": "2.10.0+cpu",
+      "matplotlib": "3.10.8"
+    }
+  },
+  {
+    "name": "continuous_neural_tangent",
+    "seed": 5,
+    "method": 2,
+    "optimizer": "GA",
+    "candidate": "NeuralLyapunov",
+    "system_name": "tangent_continuous",
+    "budget": "full",
+    "search_limit": 1.0,
+    "coarse_resolution": 21,
+    "refinement_resolutions": [
+      21,
+      101,
+      201
+    ],
+    "audit_sample_count": 100000,
+    "audit_seed": 20260825,
+    "value_tolerance": 1e-12,
+    "decrease_tolerance": 1e-12,
+    "local_value_tolerance": 1e-10,
+    "local_gradient_tolerance": 1e-10,
+    "local_eigenvalue_tolerance": 1e-09,
+    "objective": -1.0,
+    "elapsed_s": 2.538079006999965,
+    "optimizer_evaluations": 2808,
+    "optimizer_hyperparameters": {
+      "population_size": 72,
+      "generations": 38
+    },
+    "parameter_bounds": [
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ]
+    ],
+    "optimizer_completed": true,
+    "optimizer_message": "Completed the configured GA evaluation budget with a finite best objective.",
+    "local_valid": true,
+    "equilibrium_residual_inf": 0.0,
+    "equilibrium_tolerance": 1e-12,
+    "equilibrium_valid": true,
+    "jacobian_atol": 1e-07,
+    "jacobian_rtol": 1e-05,
+    "jacobian_steps": [
+      0.0001,
+      1e-05,
+      1e-06
+    ],
+    "jacobian_residual_inf": 3.33288951992472e-13,
+    "jacobian_tolerance": 1.0100000000003334e-05,
+    "jacobian_best_step": 1e-06,
+    "jacobian_scale_diagnostics": [
+      {
+        "step": 0.0001,
+        "residual_inf": 3.333333387089965e-09,
+        "tolerance": 1.0100000033333335e-05,
+        "valid": true
+      },
+      {
+        "step": 1e-05,
+        "residual_inf": 3.33333360913457e-11,
+        "tolerance": 1.0100000000333334e-05,
+        "valid": true
+      },
+      {
+        "step": 1e-06,
+        "residual_inf": 3.33288951992472e-13,
+        "tolerance": 1.0100000000003334e-05,
+        "valid": true
+      }
+    ],
+    "jacobian_pass_count": 3,
+    "jacobian_required_passes": 2,
+    "jacobian_valid": true,
+    "v0_abs": 0.0,
+    "grad_v0_inf": 2.498001805406602e-16,
+    "lambda_v_min": 2.660462013174422,
+    "lambda_g_max": -3.333795458403994,
+    "validation": {
+      "local": {
+        "equilibrium_residual_inf": 0.0,
+        "equilibrium_tolerance": 1e-12,
+        "equilibrium_valid": true,
+        "jacobian_residual_inf": 3.33288951992472e-13,
+        "jacobian_tolerance": 1.0100000000003334e-05,
+        "jacobian_best_step": 1e-06,
+        "jacobian_scale_diagnostics": [
+          {
+            "step": 0.0001,
+            "residual_inf": 3.333333387089965e-09,
+            "tolerance": 1.0100000033333335e-05,
+            "valid": true
+          },
+          {
+            "step": 1e-05,
+            "residual_inf": 3.33333360913457e-11,
+            "tolerance": 1.0100000000333334e-05,
+            "valid": true
+          },
+          {
+            "step": 1e-06,
+            "residual_inf": 3.33288951992472e-13,
+            "tolerance": 1.0100000000003334e-05,
+            "valid": true
+          }
+        ],
+        "jacobian_pass_count": 3,
+        "jacobian_required_passes": 2,
+        "jacobian_valid": true,
+        "v0_abs": 0.0,
+        "grad_v0_inf": 2.498001805406602e-16,
+        "lambda_v_min": 2.660462013174422,
+        "lambda_g_max": -3.333795458403994,
+        "value_tolerance": 1e-10,
+        "gradient_tolerance": 1e-10,
+        "eigenvalue_tolerance": 1e-09,
+        "valid": true
+      },
+      "levels": [
+        {
+          "resolution": 21,
+          "c_star": null,
+          "retained_points": 440,
+          "total_nonzero": 440,
+          "retained_fraction": 1.0,
+          "bad_v_inside": 0,
+          "bad_g_inside": 0,
+          "bad_union_inside": 0,
+          "value_tolerance": 1e-12,
+          "decrease_tolerance": 1e-12,
+          "touches_search_boundary": true,
+          "level_set_enclosed": false,
+          "search_box_limited": true,
+          "validation_status": "search_box_limited"
+        },
+        {
+          "resolution": 101,
+          "c_star": null,
+          "retained_points": 10200,
+          "total_nonzero": 10200,
+          "retained_fraction": 1.0,
+          "bad_v_inside": 0,
+          "bad_g_inside": 0,
+          "bad_union_inside": 0,
+          "value_tolerance": 1e-12,
+          "decrease_tolerance": 1e-12,
+          "touches_search_boundary": true,
+          "level_set_enclosed": false,
+          "search_box_limited": true,
+          "validation_status": "search_box_limited"
+        },
+        {
+          "resolution": 201,
+          "c_star": null,
+          "retained_points": 40400,
+          "total_nonzero": 40400,
+          "retained_fraction": 1.0,
+          "bad_v_inside": 0,
+          "bad_g_inside": 0,
+          "bad_union_inside": 0,
+          "value_tolerance": 1e-12,
+          "decrease_tolerance": 1e-12,
+          "touches_search_boundary": true,
+          "level_set_enclosed": false,
+          "search_box_limited": true,
+          "validation_status": "search_box_limited"
+        }
+      ],
+      "reported_grid": {
+        "resolution": 201,
+        "c_star": null,
+        "retained_points": 40400,
+        "total_nonzero": 40400,
+        "retained_fraction": 1.0,
+        "bad_v_inside": 0,
+        "bad_g_inside": 0,
+        "bad_union_inside": 0,
+        "value_tolerance": 1e-12,
+        "decrease_tolerance": 1e-12,
+        "touches_search_boundary": true,
+        "level_set_enclosed": false,
+        "search_box_limited": true,
+        "validation_status": "search_box_limited"
+      },
+      "refined_c_star": null,
+      "reported_c_star": null,
+      "level_set_safety_factor": 0.98,
+      "audit": {
+        "kind": "deterministic_uniform_random",
+        "region_definition": "full_sampled_sublevel_V_lt_c",
+        "sample_count": 100000,
+        "seed": 20260825,
+        "boundary_samples_per_edge": 2001,
+        "frozen_c_star": null,
+        "sampled_sublevel_points": 100000,
+        "sampled_sublevel_fraction": 1.0,
+        "bad_v_inside": 0,
+        "bad_g_inside": 0,
+        "bad_union_inside": 0,
+        "value_tolerance": 1e-12,
+        "decrease_tolerance": 1e-12,
+        "touches_search_boundary": true,
+        "level_set_enclosed": false,
+        "search_box_limited": true,
+        "validation_status": "search_box_limited"
+      },
+      "validation_status": "search_box_limited",
+      "reportable": true
+    },
+    "parameters": [
+      0.8701625407634482,
+      -1.4625800775190485,
+      -0.5450031917934653,
+      2.0,
+      -0.4180317518304695,
+      0.3632976317578165,
+      -1.1542613004697828,
+      -0.15961987582606052,
+      -0.9644596473398976,
+      -0.5577316466838536,
+      1.6913612605656296,
+      2.0,
+      -1.1303697917942215,
+      -0.09767609793554818,
+      -0.9475927417813501,
+      0.6443727545056496,
+      1.5235056544895569,
+      -0.03132499875251042,
+      1.3541224183170342,
+      1.3137388450868583,
+      0.09381135905368393,
+      -0.600931558027602,
+      -0.7535780694427036,
+      1.2499891215716468,
+      1.4135580196270139,
+      -0.5916127642471001,
+      -0.4031059914893163,
+      0.39754029442539623,
+      -1.2173598800405503,
+      1.930649454478204,
+      1.4170243379541925,
+      1.112292836543343,
+      0.8525048018548793,
+      0.5586446484035277,
+      -1.1167674305000637,
+      -0.6730030604322115,
+      -1.5328946544653634,
+      -0.7815931814268886,
+      1.0837110919730788,
+      -1.2511269905554336,
+      0.8783752762794588,
+      -0.7582256098511224,
+      -1.1496594572115715,
+      -1.9466396128241643,
+      0.11304494880785787,
+      -0.09114820187842941,
+      0.8680379842178356,
+      0.021909900188995357
+    ],
+    "environment": {
+      "python": "3.13.5",
+      "python_implementation": "CPython",
+      "platform_system": "Linux",
+      "platform_release": "6.18.35",
+      "machine": "x86_64",
+      "architecture": "64bit",
+      "numpy": "2.3.5",
+      "numpy_linear_algebra": {
+        "blas": {
+          "name": "scipy-openblas",
+          "version": "0.3.30",
+          "openblas configuration": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64"
+        },
+        "lapack": {
+          "name": "scipy-openblas",
+          "version": "0.3.30",
+          "openblas configuration": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64"
+        }
+      },
+      "torch": "2.10.0+cpu",
+      "matplotlib": "3.10.8"
+    }
+  },
+  {
+    "name": "continuous_neural_tangent",
+    "seed": 6,
+    "method": 2,
+    "optimizer": "GA",
+    "candidate": "NeuralLyapunov",
+    "system_name": "tangent_continuous",
+    "budget": "full",
+    "search_limit": 1.0,
+    "coarse_resolution": 21,
+    "refinement_resolutions": [
+      21,
+      101,
+      201
+    ],
+    "audit_sample_count": 100000,
+    "audit_seed": 20260825,
+    "value_tolerance": 1e-12,
+    "decrease_tolerance": 1e-12,
+    "local_value_tolerance": 1e-10,
+    "local_gradient_tolerance": 1e-10,
+    "local_eigenvalue_tolerance": 1e-09,
+    "objective": -1.0,
+    "elapsed_s": 3.4480995680000888,
+    "optimizer_evaluations": 2808,
+    "optimizer_hyperparameters": {
+      "population_size": 72,
+      "generations": 38
+    },
+    "parameter_bounds": [
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ]
+    ],
+    "optimizer_completed": true,
+    "optimizer_message": "Completed the configured GA evaluation budget with a finite best objective.",
+    "local_valid": true,
+    "equilibrium_residual_inf": 0.0,
+    "equilibrium_tolerance": 1e-12,
+    "equilibrium_valid": true,
+    "jacobian_atol": 1e-07,
+    "jacobian_rtol": 1e-05,
+    "jacobian_steps": [
+      0.0001,
+      1e-05,
+      1e-06
+    ],
+    "jacobian_residual_inf": 3.33288951992472e-13,
+    "jacobian_tolerance": 1.0100000000003334e-05,
+    "jacobian_best_step": 1e-06,
+    "jacobian_scale_diagnostics": [
+      {
+        "step": 0.0001,
+        "residual_inf": 3.333333387089965e-09,
+        "tolerance": 1.0100000033333335e-05,
+        "valid": true
+      },
+      {
+        "step": 1e-05,
+        "residual_inf": 3.33333360913457e-11,
+        "tolerance": 1.0100000000333334e-05,
+        "valid": true
+      },
+      {
+        "step": 1e-06,
+        "residual_inf": 3.33288951992472e-13,
+        "tolerance": 1.0100000000003334e-05,
+        "valid": true
+      }
+    ],
+    "jacobian_pass_count": 3,
+    "jacobian_required_passes": 2,
+    "jacobian_valid": true,
+    "v0_abs": 0.0,
+    "grad_v0_inf": 9.992007221626409e-16,
+    "lambda_v_min": 1.7588705507077538,
+    "lambda_g_max": -3.430386452863727,
+    "validation": {
+      "local": {
+        "equilibrium_residual_inf": 0.0,
+        "equilibrium_tolerance": 1e-12,
+        "equilibrium_valid": true,
+        "jacobian_residual_inf": 3.33288951992472e-13,
+        "jacobian_tolerance": 1.0100000000003334e-05,
+        "jacobian_best_step": 1e-06,
+        "jacobian_scale_diagnostics": [
+          {
+            "step": 0.0001,
+            "residual_inf": 3.333333387089965e-09,
+            "tolerance": 1.0100000033333335e-05,
+            "valid": true
+          },
+          {
+            "step": 1e-05,
+            "residual_inf": 3.33333360913457e-11,
+            "tolerance": 1.0100000000333334e-05,
+            "valid": true
+          },
+          {
+            "step": 1e-06,
+            "residual_inf": 3.33288951992472e-13,
+            "tolerance": 1.0100000000003334e-05,
+            "valid": true
+          }
+        ],
+        "jacobian_pass_count": 3,
+        "jacobian_required_passes": 2,
+        "jacobian_valid": true,
+        "v0_abs": 0.0,
+        "grad_v0_inf": 9.992007221626409e-16,
+        "lambda_v_min": 1.7588705507077538,
+        "lambda_g_max": -3.430386452863727,
+        "value_tolerance": 1e-10,
+        "gradient_tolerance": 1e-10,
+        "eigenvalue_tolerance": 1e-09,
+        "valid": true
+      },
+      "levels": [
+        {
+          "resolution": 21,
+          "c_star": null,
+          "retained_points": 440,
+          "total_nonzero": 440,
+          "retained_fraction": 1.0,
+          "bad_v_inside": 0,
+          "bad_g_inside": 0,
+          "bad_union_inside": 0,
+          "value_tolerance": 1e-12,
+          "decrease_tolerance": 1e-12,
+          "touches_search_boundary": true,
+          "level_set_enclosed": false,
+          "search_box_limited": true,
+          "validation_status": "search_box_limited"
+        },
+        {
+          "resolution": 101,
+          "c_star": null,
+          "retained_points": 10200,
+          "total_nonzero": 10200,
+          "retained_fraction": 1.0,
+          "bad_v_inside": 0,
+          "bad_g_inside": 0,
+          "bad_union_inside": 0,
+          "value_tolerance": 1e-12,
+          "decrease_tolerance": 1e-12,
+          "touches_search_boundary": true,
+          "level_set_enclosed": false,
+          "search_box_limited": true,
+          "validation_status": "search_box_limited"
+        },
+        {
+          "resolution": 201,
+          "c_star": null,
+          "retained_points": 40400,
+          "total_nonzero": 40400,
+          "retained_fraction": 1.0,
+          "bad_v_inside": 0,
+          "bad_g_inside": 0,
+          "bad_union_inside": 0,
+          "value_tolerance": 1e-12,
+          "decrease_tolerance": 1e-12,
+          "touches_search_boundary": true,
+          "level_set_enclosed": false,
+          "search_box_limited": true,
+          "validation_status": "search_box_limited"
+        }
+      ],
+      "reported_grid": {
+        "resolution": 201,
+        "c_star": null,
+        "retained_points": 40400,
+        "total_nonzero": 40400,
+        "retained_fraction": 1.0,
+        "bad_v_inside": 0,
+        "bad_g_inside": 0,
+        "bad_union_inside": 0,
+        "value_tolerance": 1e-12,
+        "decrease_tolerance": 1e-12,
+        "touches_search_boundary": true,
+        "level_set_enclosed": false,
+        "search_box_limited": true,
+        "validation_status": "search_box_limited"
+      },
+      "refined_c_star": null,
+      "reported_c_star": null,
+      "level_set_safety_factor": 0.98,
+      "audit": {
+        "kind": "deterministic_uniform_random",
+        "region_definition": "full_sampled_sublevel_V_lt_c",
+        "sample_count": 100000,
+        "seed": 20260825,
+        "boundary_samples_per_edge": 2001,
+        "frozen_c_star": null,
+        "sampled_sublevel_points": 100000,
+        "sampled_sublevel_fraction": 1.0,
+        "bad_v_inside": 0,
+        "bad_g_inside": 0,
+        "bad_union_inside": 0,
+        "value_tolerance": 1e-12,
+        "decrease_tolerance": 1e-12,
+        "touches_search_boundary": true,
+        "level_set_enclosed": false,
+        "search_box_limited": true,
+        "validation_status": "search_box_limited"
+      },
+      "validation_status": "search_box_limited",
+      "reportable": true
+    },
+    "parameters": [
+      -0.21731975801444714,
+      -0.7760445765671957,
+      0.7374851672723455,
+      0.24745190064471234,
+      0.08122536560483246,
+      -2.0,
+      -1.0496534297635618,
+      0.9104412007026823,
+      0.15898607718155927,
+      0.1791335713808197,
+      -0.37897828391975363,
+      1.1679877027983918,
+      0.30971397205264994,
+      -1.089297243097966,
+      -1.1530751741464138,
+      -0.5056572784084716,
+      -2.0,
+      0.22816838780642776,
+      1.5583004209928724,
+      0.3484039165086834,
+      -0.539969977866758,
+      1.7935538925108871,
+      2.0,
+      -0.7720054433419843,
+      1.4359962446364385,
+      -0.8782677352849118,
+      -0.08632751353548496,
+      -0.7311370386890086,
+      0.3502239597576944,
+      -1.0692201150304443,
+      -0.6840696630138844,
+      -0.31445682460080904,
+      0.6752703749478668,
+      1.180432567158702,
+      -1.4235549316600213,
+      0.18589824152584533,
+      -1.8161727892299357,
+      0.6954171613817006,
+      -1.5906006791897902,
+      0.7845735215336227,
+      0.026528014121584148,
+      1.1705017416613028,
+      -0.3953282438284143,
+      0.1844269682687237,
+      -0.8281465912087078,
+      -2.0,
+      0.43841663415436477,
+      0.17466532264013962
+    ],
+    "environment": {
+      "python": "3.13.5",
+      "python_implementation": "CPython",
+      "platform_system": "Linux",
+      "platform_release": "6.18.35",
+      "machine": "x86_64",
+      "architecture": "64bit",
+      "numpy": "2.3.5",
+      "numpy_linear_algebra": {
+        "blas": {
+          "name": "scipy-openblas",
+          "version": "0.3.30",
+          "openblas configuration": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64"
+        },
+        "lapack": {
+          "name": "scipy-openblas",
+          "version": "0.3.30",
+          "openblas configuration": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64"
+        }
+      },
+      "torch": "2.10.0+cpu",
+      "matplotlib": "3.10.8"
+    }
+  },
+  {
+    "name": "continuous_neural_tangent",
+    "seed": 7,
+    "method": 2,
+    "optimizer": "GA",
+    "candidate": "NeuralLyapunov",
+    "system_name": "tangent_continuous",
+    "budget": "full",
+    "search_limit": 1.0,
+    "coarse_resolution": 21,
+    "refinement_resolutions": [
+      21,
+      101,
+      201
+    ],
+    "audit_sample_count": 100000,
+    "audit_seed": 20260825,
+    "value_tolerance": 1e-12,
+    "decrease_tolerance": 1e-12,
+    "local_value_tolerance": 1e-10,
+    "local_gradient_tolerance": 1e-10,
+    "local_eigenvalue_tolerance": 1e-09,
+    "objective": -1.0,
+    "elapsed_s": 3.2190505940000094,
+    "optimizer_evaluations": 2808,
+    "optimizer_hyperparameters": {
+      "population_size": 72,
+      "generations": 38
+    },
+    "parameter_bounds": [
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ]
+    ],
+    "optimizer_completed": true,
+    "optimizer_message": "Completed the configured GA evaluation budget with a finite best objective.",
+    "local_valid": true,
+    "equilibrium_residual_inf": 0.0,
+    "equilibrium_tolerance": 1e-12,
+    "equilibrium_valid": true,
+    "jacobian_atol": 1e-07,
+    "jacobian_rtol": 1e-05,
+    "jacobian_steps": [
+      0.0001,
+      1e-05,
+      1e-06
+    ],
+    "jacobian_residual_inf": 3.33288951992472e-13,
+    "jacobian_tolerance": 1.0100000000003334e-05,
+    "jacobian_best_step": 1e-06,
+    "jacobian_scale_diagnostics": [
+      {
+        "step": 0.0001,
+        "residual_inf": 3.333333387089965e-09,
+        "tolerance": 1.0100000033333335e-05,
+        "valid": true
+      },
+      {
+        "step": 1e-05,
+        "residual_inf": 3.33333360913457e-11,
+        "tolerance": 1.0100000000333334e-05,
+        "valid": true
+      },
+      {
+        "step": 1e-06,
+        "residual_inf": 3.33288951992472e-13,
+        "tolerance": 1.0100000000003334e-05,
+        "valid": true
+      }
+    ],
+    "jacobian_pass_count": 3,
+    "jacobian_required_passes": 2,
+    "jacobian_valid": true,
+    "v0_abs": 0.0,
+    "grad_v0_inf": 2.220446049250313e-16,
+    "lambda_v_min": 1.8648694774577645,
+    "lambda_g_max": -1.5434907679406837,
+    "validation": {
+      "local": {
+        "equilibrium_residual_inf": 0.0,
+        "equilibrium_tolerance": 1e-12,
+        "equilibrium_valid": true,
+        "jacobian_residual_inf": 3.33288951992472e-13,
+        "jacobian_tolerance": 1.0100000000003334e-05,
+        "jacobian_best_step": 1e-06,
+        "jacobian_scale_diagnostics": [
+          {
+            "step": 0.0001,
+            "residual_inf": 3.333333387089965e-09,
+            "tolerance": 1.0100000033333335e-05,
+            "valid": true
+          },
+          {
+            "step": 1e-05,
+            "residual_inf": 3.33333360913457e-11,
+            "tolerance": 1.0100000000333334e-05,
+            "valid": true
+          },
+          {
+            "step": 1e-06,
+            "residual_inf": 3.33288951992472e-13,
+            "tolerance": 1.0100000000003334e-05,
+            "valid": true
+          }
+        ],
+        "jacobian_pass_count": 3,
+        "jacobian_required_passes": 2,
+        "jacobian_valid": true,
+        "v0_abs": 0.0,
+        "grad_v0_inf": 2.220446049250313e-16,
+        "lambda_v_min": 1.8648694774577645,
+        "lambda_g_max": -1.5434907679406837,
+        "value_tolerance": 1e-10,
+        "gradient_tolerance": 1e-10,
+        "eigenvalue_tolerance": 1e-09,
+        "valid": true
+      },
+      "levels": [
+        {
+          "resolution": 21,
+          "c_star": null,
+          "retained_points": 440,
+          "total_nonzero": 440,
+          "retained_fraction": 1.0,
+          "bad_v_inside": 0,
+          "bad_g_inside": 0,
+          "bad_union_inside": 0,
+          "value_tolerance": 1e-12,
+          "decrease_tolerance": 1e-12,
+          "touches_search_boundary": true,
+          "level_set_enclosed": false,
+          "search_box_limited": true,
+          "validation_status": "search_box_limited"
+        },
+        {
+          "resolution": 101,
+          "c_star": null,
+          "retained_points": 10200,
+          "total_nonzero": 10200,
+          "retained_fraction": 1.0,
+          "bad_v_inside": 0,
+          "bad_g_inside": 0,
+          "bad_union_inside": 0,
+          "value_tolerance": 1e-12,
+          "decrease_tolerance": 1e-12,
+          "touches_search_boundary": true,
+          "level_set_enclosed": false,
+          "search_box_limited": true,
+          "validation_status": "search_box_limited"
+        },
+        {
+          "resolution": 201,
+          "c_star": null,
+          "retained_points": 40400,
+          "total_nonzero": 40400,
+          "retained_fraction": 1.0,
+          "bad_v_inside": 0,
+          "bad_g_inside": 0,
+          "bad_union_inside": 0,
+          "value_tolerance": 1e-12,
+          "decrease_tolerance": 1e-12,
+          "touches_search_boundary": true,
+          "level_set_enclosed": false,
+          "search_box_limited": true,
+          "validation_status": "search_box_limited"
+        }
+      ],
+      "reported_grid": {
+        "resolution": 201,
+        "c_star": null,
+        "retained_points": 40400,
+        "total_nonzero": 40400,
+        "retained_fraction": 1.0,
+        "bad_v_inside": 0,
+        "bad_g_inside": 0,
+        "bad_union_inside": 0,
+        "value_tolerance": 1e-12,
+        "decrease_tolerance": 1e-12,
+        "touches_search_boundary": true,
+        "level_set_enclosed": false,
+        "search_box_limited": true,
+        "validation_status": "search_box_limited"
+      },
+      "refined_c_star": null,
+      "reported_c_star": null,
+      "level_set_safety_factor": 0.98,
+      "audit": {
+        "kind": "deterministic_uniform_random",
+        "region_definition": "full_sampled_sublevel_V_lt_c",
+        "sample_count": 100000,
+        "seed": 20260825,
+        "boundary_samples_per_edge": 2001,
+        "frozen_c_star": null,
+        "sampled_sublevel_points": 100000,
+        "sampled_sublevel_fraction": 1.0,
+        "bad_v_inside": 0,
+        "bad_g_inside": 0,
+        "bad_union_inside": 0,
+        "value_tolerance": 1e-12,
+        "decrease_tolerance": 1e-12,
+        "touches_search_boundary": true,
+        "level_set_enclosed": false,
+        "search_box_limited": true,
+        "validation_status": "search_box_limited"
+      },
+      "validation_status": "search_box_limited",
+      "reportable": true
+    },
+    "parameters": [
+      0.5279349508283954,
+      -1.1715917666280573,
+      -0.2966945104309483,
+      -1.3661100748942174,
+      -0.7396889027513469,
+      0.5487175377092294,
+      -1.7687500023812446,
+      -1.202718265451798,
+      0.9315524402882167,
+      -1.0675177391302035,
+      -0.10325415381901848,
+      0.025885134403431737,
+      -0.3188106547591268,
+      0.28288318231839854,
+      -1.0944554590965854,
+      1.6317949542250543,
+      1.5730270038976657,
+      0.6767836208949274,
+      -0.9504937151880058,
+      0.7672843714393333,
+      -1.383189720096757,
+      1.2324134505121136,
+      -0.4523480647402929,
+      -0.4467413931199373,
+      -1.8263763956074284,
+      -1.7563008065668062,
+      0.4359490088744246,
+      1.3471898573222825,
+      0.7801473705892359,
+      0.26577534392455965,
+      -0.2628756429088277,
+      -0.3832012890701325,
+      1.2233897311829085,
+      0.7829832749209231,
+      -0.28063505279051626,
+      0.8887751441621123,
+      1.5212141722268202,
+      1.7709804847643964,
+      -0.9301941734262116,
+      0.0185957386774665,
+      -0.9472704133116745,
+      -0.9557523335108735,
+      -1.3529997426006009,
+      0.6910690894785195,
+      -0.8209436633489393,
+      -1.1656049427512616,
+      0.7432143311490071,
+      -0.8177828404047798
+    ],
+    "environment": {
+      "python": "3.13.5",
+      "python_implementation": "CPython",
+      "platform_system": "Linux",
+      "platform_release": "6.18.35",
+      "machine": "x86_64",
+      "architecture": "64bit",
+      "numpy": "2.3.5",
+      "numpy_linear_algebra": {
+        "blas": {
+          "name": "scipy-openblas",
+          "version": "0.3.30",
+          "openblas configuration": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64"
+        },
+        "lapack": {
+          "name": "scipy-openblas",
+          "version": "0.3.30",
+          "openblas configuration": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64"
+        }
+      },
+      "torch": "2.10.0+cpu",
+      "matplotlib": "3.10.8"
+    }
+  },
+  {
+    "name": "continuous_neural_tangent",
+    "seed": 8,
+    "method": 2,
+    "optimizer": "GA",
+    "candidate": "NeuralLyapunov",
+    "system_name": "tangent_continuous",
+    "budget": "full",
+    "search_limit": 1.0,
+    "coarse_resolution": 21,
+    "refinement_resolutions": [
+      21,
+      101,
+      201
+    ],
+    "audit_sample_count": 100000,
+    "audit_seed": 20260825,
+    "value_tolerance": 1e-12,
+    "decrease_tolerance": 1e-12,
+    "local_value_tolerance": 1e-10,
+    "local_gradient_tolerance": 1e-10,
+    "local_eigenvalue_tolerance": 1e-09,
+    "objective": -1.0,
+    "elapsed_s": 2.7596015109999144,
+    "optimizer_evaluations": 2808,
+    "optimizer_hyperparameters": {
+      "population_size": 72,
+      "generations": 38
+    },
+    "parameter_bounds": [
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ]
+    ],
+    "optimizer_completed": true,
+    "optimizer_message": "Completed the configured GA evaluation budget with a finite best objective.",
+    "local_valid": true,
+    "equilibrium_residual_inf": 0.0,
+    "equilibrium_tolerance": 1e-12,
+    "equilibrium_valid": true,
+    "jacobian_atol": 1e-07,
+    "jacobian_rtol": 1e-05,
+    "jacobian_steps": [
+      0.0001,
+      1e-05,
+      1e-06
+    ],
+    "jacobian_residual_inf": 3.33288951992472e-13,
+    "jacobian_tolerance": 1.0100000000003334e-05,
+    "jacobian_best_step": 1e-06,
+    "jacobian_scale_diagnostics": [
+      {
+        "step": 0.0001,
+        "residual_inf": 3.333333387089965e-09,
+        "tolerance": 1.0100000033333335e-05,
+        "valid": true
+      },
+      {
+        "step": 1e-05,
+        "residual_inf": 3.33333360913457e-11,
+        "tolerance": 1.0100000000333334e-05,
+        "valid": true
+      },
+      {
+        "step": 1e-06,
+        "residual_inf": 3.33288951992472e-13,
+        "tolerance": 1.0100000000003334e-05,
+        "valid": true
+      }
+    ],
+    "jacobian_pass_count": 3,
+    "jacobian_required_passes": 2,
+    "jacobian_valid": true,
+    "v0_abs": 0.0,
+    "grad_v0_inf": 1.1102230246251565e-15,
+    "lambda_v_min": 1.6639422560591797,
+    "lambda_g_max": -2.7698035642303185,
+    "validation": {
+      "local": {
+        "equilibrium_residual_inf": 0.0,
+        "equilibrium_tolerance": 1e-12,
+        "equilibrium_valid": true,
+        "jacobian_residual_inf": 3.33288951992472e-13,
+        "jacobian_tolerance": 1.0100000000003334e-05,
+        "jacobian_best_step": 1e-06,
+        "jacobian_scale_diagnostics": [
+          {
+            "step": 0.0001,
+            "residual_inf": 3.333333387089965e-09,
+            "tolerance": 1.0100000033333335e-05,
+            "valid": true
+          },
+          {
+            "step": 1e-05,
+            "residual_inf": 3.33333360913457e-11,
+            "tolerance": 1.0100000000333334e-05,
+            "valid": true
+          },
+          {
+            "step": 1e-06,
+            "residual_inf": 3.33288951992472e-13,
+            "tolerance": 1.0100000000003334e-05,
+            "valid": true
+          }
+        ],
+        "jacobian_pass_count": 3,
+        "jacobian_required_passes": 2,
+        "jacobian_valid": true,
+        "v0_abs": 0.0,
+        "grad_v0_inf": 1.1102230246251565e-15,
+        "lambda_v_min": 1.6639422560591797,
+        "lambda_g_max": -2.7698035642303185,
+        "value_tolerance": 1e-10,
+        "gradient_tolerance": 1e-10,
+        "eigenvalue_tolerance": 1e-09,
+        "valid": true
+      },
+      "levels": [
+        {
+          "resolution": 21,
+          "c_star": null,
+          "retained_points": 440,
+          "total_nonzero": 440,
+          "retained_fraction": 1.0,
+          "bad_v_inside": 0,
+          "bad_g_inside": 0,
+          "bad_union_inside": 0,
+          "value_tolerance": 1e-12,
+          "decrease_tolerance": 1e-12,
+          "touches_search_boundary": true,
+          "level_set_enclosed": false,
+          "search_box_limited": true,
+          "validation_status": "search_box_limited"
+        },
+        {
+          "resolution": 101,
+          "c_star": null,
+          "retained_points": 10200,
+          "total_nonzero": 10200,
+          "retained_fraction": 1.0,
+          "bad_v_inside": 0,
+          "bad_g_inside": 0,
+          "bad_union_inside": 0,
+          "value_tolerance": 1e-12,
+          "decrease_tolerance": 1e-12,
+          "touches_search_boundary": true,
+          "level_set_enclosed": false,
+          "search_box_limited": true,
+          "validation_status": "search_box_limited"
+        },
+        {
+          "resolution": 201,
+          "c_star": null,
+          "retained_points": 40400,
+          "total_nonzero": 40400,
+          "retained_fraction": 1.0,
+          "bad_v_inside": 0,
+          "bad_g_inside": 0,
+          "bad_union_inside": 0,
+          "value_tolerance": 1e-12,
+          "decrease_tolerance": 1e-12,
+          "touches_search_boundary": true,
+          "level_set_enclosed": false,
+          "search_box_limited": true,
+          "validation_status": "search_box_limited"
+        }
+      ],
+      "reported_grid": {
+        "resolution": 201,
+        "c_star": null,
+        "retained_points": 40400,
+        "total_nonzero": 40400,
+        "retained_fraction": 1.0,
+        "bad_v_inside": 0,
+        "bad_g_inside": 0,
+        "bad_union_inside": 0,
+        "value_tolerance": 1e-12,
+        "decrease_tolerance": 1e-12,
+        "touches_search_boundary": true,
+        "level_set_enclosed": false,
+        "search_box_limited": true,
+        "validation_status": "search_box_limited"
+      },
+      "refined_c_star": null,
+      "reported_c_star": null,
+      "level_set_safety_factor": 0.98,
+      "audit": {
+        "kind": "deterministic_uniform_random",
+        "region_definition": "full_sampled_sublevel_V_lt_c",
+        "sample_count": 100000,
+        "seed": 20260825,
+        "boundary_samples_per_edge": 2001,
+        "frozen_c_star": null,
+        "sampled_sublevel_points": 100000,
+        "sampled_sublevel_fraction": 1.0,
+        "bad_v_inside": 0,
+        "bad_g_inside": 0,
+        "bad_union_inside": 0,
+        "value_tolerance": 1e-12,
+        "decrease_tolerance": 1e-12,
+        "touches_search_boundary": true,
+        "level_set_enclosed": false,
+        "search_box_limited": true,
+        "validation_status": "search_box_limited"
+      },
+      "validation_status": "search_box_limited",
+      "reportable": true
+    },
+    "parameters": [
+      1.6050827211184973,
+      1.6688306320016655,
+      0.22474823804375976,
+      -0.7313194519694388,
+      -1.553445597572666,
+      1.4438414491806952,
+      -0.7585047134910416,
+      1.2770984107207344,
+      -0.6656985196015404,
+      -1.195480094657737,
+      0.5547554949425515,
+      -0.17215067243175097,
+      -1.208361296115405,
+      -0.8349932518616794,
+      0.009226303805352387,
+      -0.45600239904183093,
+      1.318050538368869,
+      1.5731481184137168,
+      1.4154302757030455,
+      -0.1313005213359988,
+      0.2378147654346665,
+      -1.5878961777632026,
+      1.0574558663164293,
+      1.5949227905943966,
+      0.009592621091067954,
+      0.08766729898872327,
+      1.8113514091847316,
+      -1.8270400003575755,
+      1.6248670819362498,
+      1.8841404005119347,
+      1.3817656701478476,
+      -1.4157691535542902,
+      1.0660712901389893,
+      0.41122615330197565,
+      1.5297826125515734,
+      0.1444504944269207,
+      -1.830855737536734,
+      0.8121774526021555,
+      -1.00912269188046,
+      0.4110124741055601,
+      -1.5821479296237997,
+      -1.7207569855496514,
+      0.2819160979568376,
+      1.171848802994914,
+      -1.774696759639185,
+      -1.478249057309092,
+      -0.2849061533682353,
+      0.11094501824498382
+    ],
+    "environment": {
+      "python": "3.13.5",
+      "python_implementation": "CPython",
+      "platform_system": "Linux",
+      "platform_release": "6.18.35",
+      "machine": "x86_64",
+      "architecture": "64bit",
+      "numpy": "2.3.5",
+      "numpy_linear_algebra": {
+        "blas": {
+          "name": "scipy-openblas",
+          "version": "0.3.30",
+          "openblas configuration": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64"
+        },
+        "lapack": {
+          "name": "scipy-openblas",
+          "version": "0.3.30",
+          "openblas configuration": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64"
+        }
+      },
+      "torch": "2.10.0+cpu",
+      "matplotlib": "3.10.8"
+    }
+  },
+  {
+    "name": "continuous_neural_tangent",
+    "seed": 9,
+    "method": 2,
+    "optimizer": "GA",
+    "candidate": "NeuralLyapunov",
+    "system_name": "tangent_continuous",
+    "budget": "full",
+    "search_limit": 1.0,
+    "coarse_resolution": 21,
+    "refinement_resolutions": [
+      21,
+      101,
+      201
+    ],
+    "audit_sample_count": 100000,
+    "audit_seed": 20260825,
+    "value_tolerance": 1e-12,
+    "decrease_tolerance": 1e-12,
+    "local_value_tolerance": 1e-10,
+    "local_gradient_tolerance": 1e-10,
+    "local_eigenvalue_tolerance": 1e-09,
+    "objective": -1.0,
+    "elapsed_s": 2.7241550520000146,
+    "optimizer_evaluations": 2808,
+    "optimizer_hyperparameters": {
+      "population_size": 72,
+      "generations": 38
+    },
+    "parameter_bounds": [
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ],
+      [
+        -2.0,
+        2.0
+      ]
+    ],
+    "optimizer_completed": true,
+    "optimizer_message": "Completed the configured GA evaluation budget with a finite best objective.",
+    "local_valid": true,
+    "equilibrium_residual_inf": 0.0,
+    "equilibrium_tolerance": 1e-12,
+    "equilibrium_valid": true,
+    "jacobian_atol": 1e-07,
+    "jacobian_rtol": 1e-05,
+    "jacobian_steps": [
+      0.0001,
+      1e-05,
+      1e-06
+    ],
+    "jacobian_residual_inf": 3.33288951992472e-13,
+    "jacobian_tolerance": 1.0100000000003334e-05,
+    "jacobian_best_step": 1e-06,
+    "jacobian_scale_diagnostics": [
+      {
+        "step": 0.0001,
+        "residual_inf": 3.333333387089965e-09,
+        "tolerance": 1.0100000033333335e-05,
+        "valid": true
+      },
+      {
+        "step": 1e-05,
+        "residual_inf": 3.33333360913457e-11,
+        "tolerance": 1.0100000000333334e-05,
+        "valid": true
+      },
+      {
+        "step": 1e-06,
+        "residual_inf": 3.33288951992472e-13,
+        "tolerance": 1.0100000000003334e-05,
+        "valid": true
+      }
+    ],
+    "jacobian_pass_count": 3,
+    "jacobian_required_passes": 2,
+    "jacobian_valid": true,
+    "v0_abs": 0.0,
+    "grad_v0_inf": 1.3322676295501878e-15,
+    "lambda_v_min": 0.9004789016994379,
+    "lambda_g_max": -0.7416340404129724,
+    "validation": {
+      "local": {
+        "equilibrium_residual_inf": 0.0,
+        "equilibrium_tolerance": 1e-12,
+        "equilibrium_valid": true,
+        "jacobian_residual_inf": 3.33288951992472e-13,
+        "jacobian_tolerance": 1.0100000000003334e-05,
+        "jacobian_best_step": 1e-06,
+        "jacobian_scale_diagnostics": [
+          {
+            "step": 0.0001,
+            "residual_inf": 3.333333387089965e-09,
+            "tolerance": 1.0100000033333335e-05,
+            "valid": true
+          },
+          {
+            "step": 1e-05,
+            "residual_inf": 3.33333360913457e-11,
+            "tolerance": 1.0100000000333334e-05,
+            "valid": true
+          },
+          {
+            "step": 1e-06,
+            "residual_inf": 3.33288951992472e-13,
+            "tolerance": 1.0100000000003334e-05,
+            "valid": true
+          }
+        ],
+        "jacobian_pass_count": 3,
+        "jacobian_required_passes": 2,
+        "jacobian_valid": true,
+        "v0_abs": 0.0,
+        "grad_v0_inf": 1.3322676295501878e-15,
+        "lambda_v_min": 0.9004789016994379,
+        "lambda_g_max": -0.7416340404129724,
+        "value_tolerance": 1e-10,
+        "gradient_tolerance": 1e-10,
+        "eigenvalue_tolerance": 1e-09,
+        "valid": true
+      },
+      "levels": [
+        {
+          "resolution": 21,
+          "c_star": null,
+          "retained_points": 440,
+          "total_nonzero": 440,
+          "retained_fraction": 1.0,
+          "bad_v_inside": 0,
+          "bad_g_inside": 0,
+          "bad_union_inside": 0,
+          "value_tolerance": 1e-12,
+          "decrease_tolerance": 1e-12,
+          "touches_search_boundary": true,
+          "level_set_enclosed": false,
+          "search_box_limited": true,
+          "validation_status": "search_box_limited"
+        },
+        {
+          "resolution": 101,
+          "c_star": null,
+          "retained_points": 10200,
+          "total_nonzero": 10200,
+          "retained_fraction": 1.0,
+          "bad_v_inside": 0,
+          "bad_g_inside": 0,
+          "bad_union_inside": 0,
+          "value_tolerance": 1e-12,
+          "decrease_tolerance": 1e-12,
+          "touches_search_boundary": true,
+          "level_set_enclosed": false,
+          "search_box_limited": true,
+          "validation_status": "search_box_limited"
+        },
+        {
+          "resolution": 201,
+          "c_star": null,
+          "retained_points": 40400,
+          "total_nonzero": 40400,
+          "retained_fraction": 1.0,
+          "bad_v_inside": 0,
+          "bad_g_inside": 0,
+          "bad_union_inside": 0,
+          "value_tolerance": 1e-12,
+          "decrease_tolerance": 1e-12,
+          "touches_search_boundary": true,
+          "level_set_enclosed": false,
+          "search_box_limited": true,
+          "validation_status": "search_box_limited"
+        }
+      ],
+      "reported_grid": {
+        "resolution": 201,
+        "c_star": null,
+        "retained_points": 40400,
+        "total_nonzero": 40400,
+        "retained_fraction": 1.0,
+        "bad_v_inside": 0,
+        "bad_g_inside": 0,
+        "bad_union_inside": 0,
+        "value_tolerance": 1e-12,
+        "decrease_tolerance": 1e-12,
+        "touches_search_boundary": true,
+        "level_set_enclosed": false,
+        "search_box_limited": true,
+        "validation_status": "search_box_limited"
+      },
+      "refined_c_star": null,
+      "reported_c_star": null,
+      "level_set_safety_factor": 0.98,
+      "audit": {
+        "kind": "deterministic_uniform_random",
+        "region_definition": "full_sampled_sublevel_V_lt_c",
+        "sample_count": 100000,
+        "seed": 20260825,
+        "boundary_samples_per_edge": 2001,
+        "frozen_c_star": null,
+        "sampled_sublevel_points": 100000,
+        "sampled_sublevel_fraction": 1.0,
+        "bad_v_inside": 0,
+        "bad_g_inside": 0,
+        "bad_union_inside": 0,
+        "value_tolerance": 1e-12,
+        "decrease_tolerance": 1e-12,
+        "touches_search_boundary": true,
+        "level_set_enclosed": false,
+        "search_box_limited": true,
+        "validation_status": "search_box_limited"
+      },
+      "validation_status": "search_box_limited",
+      "reportable": true
+    },
+    "parameters": [
+      1.3322898243796288,
+      -1.1907933064380325,
+      -1.280067781065779,
+      -1.571345136884581,
+      -1.1522241328904275,
+      -0.2042090693921299,
+      -1.8900029797863152,
+      -1.4647946092851951,
+      -1.4733324602290154,
+      -0.39699181726657606,
+      -1.1408539928029113,
+      -1.3046851408718294,
+      1.010409253216066,
+      1.1540399315514498,
+      0.1843703694032044,
+      -1.8326416413995097,
+      0.3855350155753059,
+      -1.2926105586213712,
+      0.47937840153404965,
+      0.5939899919548468,
+      -1.9440865007576114,
+      0.525073365197398,
+      0.4697132732171667,
+      -1.6843857363230827,
+      -1.7927993425409077,
+      0.03052908996735093,
+      -1.1695613768263255,
+      -1.9785894508965414,
+      -1.0485215401219703,
+      -1.2283426805216577,
+      -1.4937916038544863,
+      0.9236297569886704,
+      1.986035462819082,
+      -0.5472043029954246,
+      1.3729416297456951,
+      -1.6973848840766061,
+      0.25211938935335754,
+      1.8671926073310323,
+      0.3492040953603368,
+      1.741074933803198,
+      -1.2987521172388656,
+      0.5610666600665972,
+      -0.253619214136545,
+      1.368296384906691,
+      -0.969953915694072,
+      0.9578070998235027,
+      -1.146387103544607,
+      0.8587524276339238
+    ],
+    "environment": {
+      "python": "3.13.5",
+      "python_implementation": "CPython",
+      "platform_system": "Linux",
+      "platform_release": "6.18.35",
+      "machine": "x86_64",
+      "architecture": "64bit",
+      "numpy": "2.3.5",
+      "numpy_linear_algebra": {
+        "blas": {
+          "name": "scipy-openblas",
+          "version": "0.3.30",
+          "openblas configuration": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64"
+        },
+        "lapack": {
+          "name": "scipy-openblas",
+          "version": "0.3.30",
+          "openblas configuration": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64"
+        }
+      },
+      "torch": "2.10.0+cpu",
+      "matplotlib": "3.10.8"
+    }
+  }
+]

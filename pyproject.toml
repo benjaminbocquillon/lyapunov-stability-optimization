@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lyapunov-stability-optimization"
+version = "1.0.0"
+description = "Python/PyTorch reimplementation of optimization-based Lyapunov function search for nonlinear dynamical systems."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Benjamin Bocquillon"}]
+dependencies = ["numpy>=1.26", "matplotlib>=3.8", "torch>=2.2"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+lyapunov-reproduce = "lyapunov_stability.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]

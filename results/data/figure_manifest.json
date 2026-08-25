@@ -1,0 +1,74 @@
+{
+  "schema_version": 2,
+  "note": "Figures are regenerated from versioned candidate parameters; GA/PSO is not rerun.",
+  "source_tree_sha256": "9129f288b74e8149d229dcb2b99d4dfb4355ab9a6f3986e5343f52c458f57ca6",
+  "figures": [
+    {
+      "figure": "results/figures/method1_vs_method2.png",
+      "figure_sha256": "a446235341ff693aa65367ee191cc134cdbdf991c20a95e88b9eba17de0ba765",
+      "data_sources": [
+        "results/data/method1_quadratic_10seeds.json",
+        "results/data/method2_quadratic_10seeds.json"
+      ],
+      "data_source_sha256": [
+        "79402a7f53bb20418d3363926645fab521a40b8c912fd44da1cd44d88d4c4d26",
+        "b8be33736b4cfad98438268af83dd5d2ea9888789271dde2b901565db4117e54"
+      ],
+      "seed": 0,
+      "budget": "full",
+      "system": "difficult_nonlinear",
+      "method": [
+        1,
+        2
+      ],
+      "validation_status": [
+        "sampled_enclosed",
+        "sampled_enclosed"
+      ]
+    },
+    {
+      "figure": "results/figures/coarse_to_fine.png",
+      "figure_sha256": "fe0ff6847225dc8727a240f286d48af09c3760e8580461f6bd87b00ad8c0dec3",
+      "data_source": "results/data/figure_continuous_neural_seed71_quick.json",
+      "data_source_sha256": "fe393be959bbbecaea466ac24c76847e067c700caff337724390d892c1f8d9c8",
+      "seed": 71,
+      "budget": "quick",
+      "system": "tangent_continuous",
+      "method": 2,
+      "validation_status": "search_box_limited"
+    },
+    {
+      "figure": "results/figures/continuous_neural_surfaces.png",
+      "figure_sha256": "a65126debf9056a58b556d1c2425774a219028f4a48a0aa3380de209583fb019",
+      "data_source": "results/data/figure_continuous_neural_seed71_quick.json",
+      "data_source_sha256": "fe393be959bbbecaea466ac24c76847e067c700caff337724390d892c1f8d9c8",
+      "seed": 71,
+      "budget": "quick",
+      "system": "tangent_continuous",
+      "method": 2,
+      "validation_status": "search_box_limited"
+    },
+    {
+      "figure": "results/figures/discrete_region.png",
+      "figure_sha256": "396a40e2cf6b7979d3c630326ba2eaf78914c7645e026cfae886a36e6a7e48c2",
+      "data_source": "results/data/discrete_neural_10seeds.json",
+      "data_source_sha256": "d8c08c9b8934923f2bf1e4d5093aba1aeb8e99d237fff7810045ffe62d6a419f",
+      "seed": 0,
+      "budget": "full",
+      "system": "ncta_discrete_example3",
+      "method": 2,
+      "validation_status": "search_box_limited"
+    },
+    {
+      "figure": "results/figures/discrete_surfaces.png",
+      "figure_sha256": "5fa8133cbf3f64cd3bc96bba3bdefed70d0f5f234c6ff53a160963b5227af774",
+      "data_source": "results/data/discrete_neural_10seeds.json",
+      "data_source_sha256": "d8c08c9b8934923f2bf1e4d5093aba1aeb8e99d237fff7810045ffe62d6a419f",
+      "seed": 0,
+      "budget": "full",
+      "system": "ncta_discrete_example3",
+      "method": 2,
+      "validation_status": "search_box_limited"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "When referring to this repository in academic or research discussion, please cite the repository and associated publications."
+title: "Lyapunov Stability Optimization"
+type: software
+authors:
+  - family-names: Bocquillon
+    given-names: Benjamin
+version: 1.0.0
+date-released: "2026-08-24"
+preferred-citation:
+  type: thesis
+  authors:
+    - family-names: Bocquillon
+      given-names: Benjamin
+  title: "Méthodes d'entraînement pour l'analyse de la stabilité d'un système complexe"
+  institution:
+    name: "Université Paris-Saclay / CentraleSupélec"
+  year: 2024

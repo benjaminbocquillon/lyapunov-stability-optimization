@@ -1,0 +1,9 @@
+# Direct package versions used to generate the committed 2026-08-25 reference outputs.
+# This is not a fully hermetic transitive lock file.
+# Python: 3.13.5
+# Reference torch runtime reported itself as 2.10.0+cpu; install the CPU wheel
+# from the official PyTorch CPU index when a CPU-only environment is desired.
+numpy==2.3.5
+matplotlib==3.10.8
+torch==2.10.0
+pytest==9.0.2
